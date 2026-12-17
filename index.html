@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paddock Wire — Daily F1 Briefing | Thu, Dec 17, 2026</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
+          },
+          colors: {
+            obsidian: {
+              950: '#090A0D',
+              900: '#111318',
+              850: '#151821',
+              800: '#1B1F2A',
+              700: '#262B38',
+            },
+            racing: '#E10600',
+            team: {
+              mercedes: '#27F4D2',
+              ferrari: '#E8002D',
+              mclaren: '#FF8000',
+              redbull: '#3671C6',
+              aston: '#229971',
+              racingbulls: '#6692FF',
+              williams: '#64C4FF',
+              audi: '#F59E0B',
+              fia: '#A855F7',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Flagship obsidian-carbon dark surface */
+    body {
+      background-color: #090A0D;
+      color: #F4F5F7;
+      background-image:
+        radial-gradient(circle at 18% 0%, rgba(225, 6, 0, 0.08), transparent 38%),
+        radial-gradient(circle at 85% 12%, rgba(39, 244, 210, 0.045), transparent 32%),
+        radial-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 0);
+      background-size: 100% 100%, 100% 100%, 24px 24px;
+    }
+
+    /* Hairline borders */
+    .hairline {
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .hairline-b {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .hairline-t {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #090A0D;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #262B38;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #E10600;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    @keyframes pulse-live {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
+    }
+    .live-dot {
+      animation: pulse-live 1.8s infinite ease-in-out;
+    }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-expand {
+      animation: fadeSlideUp 0.2s ease-out forwards;
+    }
+
+    /* A quieter reading layout: keep the feed and its controls in focus. */
+    .wire-meta-bar, .reading-progress, .telemetry-sidebar, #featured-hero-container,
+    [role="group"][aria-label="View Switcher"], button[onclick="openExportModal()"] {
+      display: none !important;
+    }
+    header.sticky { background: rgba(9, 10, 13, .94); }
+    header.sticky > div { max-width: 900px; padding-top: 1rem; padding-bottom: .85rem; }
+    main { max-width: 900px !important; padding-top: 1.5rem !important; }
+    main > .grid { display: block; }
+    #news-feed-list { gap: .65rem; }
+    #news-feed-list article { border-radius: 14px; background: rgba(17, 19, 24, .72); }
+    #news-feed-list article:hover { background: #151821; border-color: rgba(255,255,255,.14); }
+    #news-feed-list article h3 { font-size: 1rem; line-height: 1.45; }
+    #news-feed-list article p { font-size: .82rem; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  </style>
+</head>
+<body class="antialiased selection:bg-racing selection:text-white min-h-screen flex flex-col">
+
+  <!-- Top Reading Progress Bar (Fixed edge indicator) -->
+  <div class="reading-progress fixed top-0 left-0 right-0 z-50 h-[2px] bg-white/5 pointer-events-none">
+    <div id="top-progress-bar" class="h-full bg-gradient-to-r from-racing via-red-500 to-team-mercedes transition-all duration-300 ease-out" style="width: 0%;"></div>
+  </div>
+
+  <!-- Top Telemetry Wire Bar -->
+  <div class="wire-meta-bar bg-obsidian-900/95 hairline-b text-[11px] font-mono tracking-wider text-gray-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between gap-4">
+      <div class="flex items-center space-x-3 overflow-x-auto no-scrollbar whitespace-nowrap">
+        <span class="inline-flex items-center text-white font-semibold">
+          <span class="w-2 h-2 rounded-full bg-racing mr-2 live-dot"></span>
+          THU, DEC 17, 2026
+        </span>
+        <span class="text-white/15">|</span>
+        <span class="text-gray-300">EDITION #351</span>
+        <span class="hidden sm:inline text-white/15">|</span>
+        <span class="hidden sm:inline text-team-mercedes">2026 CHAMPIONS: ANTONELLI / MERCEDES (736 PTS)</span>
+        <span class="hidden lg:inline text-white/15">|</span>
+        <span class="hidden lg:inline text-amber-400">3 BREAKING / DEVELOPING</span>
+      </div>
+      <div class="flex items-center space-x-3 shrink-0">
+        <span id="read-pill" class="px-2 py-0.5 rounded-full bg-white/5 hairline text-gray-200 font-semibold">
+          0 / 10 READ
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Clean Sticky Header -->
+  <header class="sticky top-0 z-30 bg-obsidian-950/90 backdrop-blur-xl hairline-b">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3.5">
+        <!-- Brand Identity -->
+        <div class="flex items-center justify-between">
+          <div class="flex items-center space-x-3">
+            <div class="w-9 h-9 rounded-xl bg-racing flex items-center justify-center shadow-lg shadow-racing/25 shrink-0">
+              <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <div>
+              <div class="flex items-center space-x-2">
+                <h1 class="text-lg sm:text-xl font-black tracking-tight text-white uppercase">Paddock Wire</h1>
+                <span class="px-1.5 py-0.5 text-[10px] font-mono font-bold bg-racing/15 text-racing border border-racing/30 rounded">F1</span>
+              </div>
+              <p class="text-[11px] text-gray-400 font-mono tracking-wide">DAILY F1 BRIEFING · EDITION #351</p>
+            </div>
+          </div>
+
+          <!-- Mobile Export Button -->
+          <button onclick="openExportModal()" class="lg:hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-obsidian-900 hairline text-xs font-mono text-gray-200 hover:text-white transition cursor-pointer">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            Export
+          </button>
+        </div>
+
+        <!-- Header Controls: Search, View Switcher, Export -->
+        <div class="flex flex-wrap sm:flex-nowrap items-center gap-2.5 w-full lg:w-auto">
+          <!-- Instant Keyword Search -->
+          <div class="relative flex-1 lg:w-72 min-w-[200px]">
+            <svg class="w-4 h-4 text-gray-500 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input
+              id="search-input"
+              type="text"
+              placeholder="Search drivers, teams, stories..."
+              class="w-full bg-obsidian-900 hairline rounded-xl pl-9 pr-12 py-2 text-xs sm:text-sm text-white placeholder-gray-500 focus:outline-none focus:border-racing focus:ring-1 focus:ring-racing transition"
+            />
+            <span id="search-hotkey" class="absolute right-2.5 top-1/2 -translate-y-1/2 px-1.5 py-0.5 rounded bg-white/5 hairline text-[10px] font-mono text-gray-400 pointer-events-none">/</span>
+            <button id="clear-search" onclick="clearSearch()" class="hidden absolute right-2 top-1/2 -translate-y-1/2 px-1.5 py-0.5 rounded bg-white/10 text-gray-300 hover:text-white text-[10px] font-mono cursor-pointer">
+              ESC
+            </button>
+          </div>
+
+          <!-- View Switcher: Editorial Feed vs. Compact Wire Grid -->
+          <div class="inline-flex items-center p-1 rounded-xl bg-obsidian-900 hairline shrink-0" role="group" aria-label="View Switcher">
+            <button
+              id="view-editorial-btn"
+              onclick="setViewMode('editorial')"
+              class="px-2.5 py-1.5 rounded-lg text-[11px] font-mono font-semibold flex items-center gap-1.5 transition cursor-pointer bg-white/10 text-white"
+              title="Editorial Feed View"
+            >
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10" />
+              </svg>
+              <span class="hidden sm:inline">Editorial</span>
+            </button>
+            <button
+              id="view-compact-btn"
+              onclick="setViewMode('compact')"
+              class="px-2.5 py-1.5 rounded-lg text-[11px] font-mono font-semibold flex items-center gap-1.5 transition cursor-pointer text-gray-400 hover:text-white"
+              title="Compact Wire Grid View"
+            >
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM14 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zM4 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1v-4zM14 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z" />
+              </svg>
+              <span class="hidden sm:inline">Wire Grid</span>
+            </button>
+          </div>
+
+          <!-- Desktop Export HTML Button -->
+          <button onclick="openExportModal()" class="hidden lg:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-obsidian-900 hover:bg-obsidian-800 hairline text-xs font-mono font-semibold text-gray-200 hover:text-white transition whitespace-nowrap cursor-pointer">
+            <svg class="w-3.5 h-3.5 text-racing" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            Export HTML
+          </button>
+        </div>
+      </div>
+
+      <!-- Category Filter Bar + Hide Read & Bookmarks -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 pt-3.5 mt-3 hairline-t">
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" id="category-filters">
+          <button data-category="ALL" class="filter-pill px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold transition cursor-pointer bg-racing text-white shadow-sm shadow-racing/30 whitespace-nowrap">All</button>
+          <button data-category="Team Moves" class="filter-pill px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold transition cursor-pointer bg-obsidian-900 text-gray-400 hover:text-white hairline whitespace-nowrap">Teams</button>
+          <button data-category="Driver News" class="filter-pill px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold transition cursor-pointer bg-obsidian-900 text-gray-400 hover:text-white hairline whitespace-nowrap">
+            Driver News
+          </button>
+          <button data-category="2027 Prep" class="filter-pill px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold transition cursor-pointer bg-obsidian-900 text-gray-400 hover:text-white hairline whitespace-nowrap">
+            2027 Prep
+          </button>
+          <button data-category="Technical & FIA" class="filter-pill px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold transition cursor-pointer bg-obsidian-900 text-gray-400 hover:text-white hairline whitespace-nowrap">
+            Technical &amp; FIA
+          </button>
+          <button data-category="Off-Track" class="filter-pill px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold transition cursor-pointer bg-obsidian-900 text-gray-400 hover:text-white hairline whitespace-nowrap">
+            Off-Track
+          </button>
+          <button data-category="BOOKMARKS" class="filter-pill px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold transition cursor-pointer bg-obsidian-900 text-amber-400 hover:text-amber-300 hairline inline-flex items-center gap-1 whitespace-nowrap">
+            <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <span id="bookmarks-filter-label">Bookmarks (0)</span>
+          </button>
+        </div>
+
+        <!-- Hide Read Toggle -->
+        <div class="flex items-center justify-end gap-2 shrink-0">
+          <button
+            id="hide-read-toggle"
+            onclick="toggleHideRead()"
+            class="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-obsidian-900 hairline text-[11px] font-mono text-gray-400 hover:text-white transition cursor-pointer"
+          >
+            <span id="hide-read-dot" class="w-2 h-2 rounded-full bg-gray-600 transition"></span>
+            Hide Read
+          </button>
+          <button onclick="markAllRead()" class="text-[11px] font-mono text-gray-400 hover:text-white underline decoration-white/20 underline-offset-4 transition cursor-pointer px-1">
+            Mark All Read
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+      <!-- Left Column: Hero Lead + Ranked Top 10 Stories (8 Cols) -->
+      <div class="lg:col-span-8 space-y-6">
+
+        <!-- Hero Lead Feature Card -->
+        <section id="featured-hero-container"></section>
+
+        <!-- Feed Subheader -->
+        <div class="flex items-center justify-between pt-1 pb-2.5 hairline-b">
+          <div class="flex items-center space-x-2.5">
+            <span class="w-1.5 h-4 bg-racing rounded-full"></span>
+            <h2 class="text-xs font-mono uppercase tracking-widest text-gray-300 font-semibold">
+              Latest F1 news
+            </h2>
+          </div>
+          <span id="results-count" class="text-xs font-mono text-gray-500">Showing 10 of 10 stories</span>
+        </div>
+
+        <!-- Stories Container (Editorial List OR Compact Wire Grid) -->
+        <div id="news-feed-list" class="space-y-3.5"></div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="hidden rounded-2xl bg-obsidian-900 hairline p-12 text-center">
+          <svg class="w-8 h-8 text-gray-600 mx-auto mb-3" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+          </svg>
+          <p class="font-mono text-xs uppercase tracking-wider text-gray-400 mb-4">No stories match your current filters</p>
+          <button onclick="resetFilters()" class="px-4 py-2 rounded-xl bg-racing hover:bg-red-700 text-white text-xs font-mono font-semibold transition cursor-pointer">
+            Reset All Filters
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Sidebar Telemetry Panel (4 Cols) -->
+      <aside class="telemetry-sidebar lg:col-span-4 space-y-5 lg:sticky lg:top-40">
+
+        <!-- Edition Metrics Quick Card -->
+        <div class="rounded-2xl bg-obsidian-900 hairline p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono uppercase tracking-widest text-gray-400 font-semibold">Edition Metrics</span>
+            <span class="text-[10px] font-mono text-racing bg-racing/10 px-2 py-0.5 rounded font-semibold">#351 · LIVE</span>
+          </div>
+          <div class="grid grid-cols-3 gap-2.5 text-center">
+            <div class="rounded-xl bg-obsidian-950 hairline p-3">
+              <div id="metric-stories" class="font-mono text-lg font-bold text-white">10</div>
+              <div class="text-[10px] font-mono text-gray-500 mt-0.5">STORIES</div>
+            </div>
+            <div class="rounded-xl bg-obsidian-950 hairline p-3">
+              <div class="font-mono text-lg font-bold text-racing">3</div>
+              <div class="text-[10px] font-mono text-gray-500 mt-0.5">BREAKING</div>
+            </div>
+            <div class="rounded-xl bg-obsidian-950 hairline p-3">
+              <div id="metric-saved" class="font-mono text-lg font-bold text-amber-400">0</div>
+              <div class="text-[10px] font-mono text-gray-500 mt-0.5">SAVED</div>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center justify-between text-[11px] font-mono mb-1.5">
+              <span class="text-gray-400">Briefing Progress</span>
+              <span id="sidebar-progress-text" class="text-white font-semibold">0%</span>
+            </div>
+            <div class="w-full h-1.5 bg-obsidian-950 rounded-full overflow-hidden hairline">
+              <div id="sidebar-progress-bar" class="h-full bg-gradient-to-r from-racing to-team-mercedes rounded-full transition-all duration-300" style="width: 0%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2026 Final Constructors' Standings -->
+        <div class="rounded-2xl bg-obsidian-900 hairline overflow-hidden">
+          <div class="px-5 py-4 hairline-b flex items-center justify-between bg-obsidian-850/60">
+            <div>
+              <span class="text-[10px] font-mono uppercase tracking-widest text-team-mercedes block">Official Classification</span>
+              <h3 class="text-sm font-bold text-white tracking-tight mt-0.5">2026 Constructors' Standings</h3>
+            </div>
+            <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-white/5 text-gray-400 hairline">FINAL</span>
+          </div>
+
+          <div class="p-5 space-y-3.5">
+            <!-- 1. Mercedes -->
+            <div>
+              <div class="flex items-center justify-between text-xs mb-1.5">
+                <div class="flex items-center space-x-2">
+                  <span class="font-mono font-bold text-team-mercedes w-4">1</span>
+                  <span class="w-1 h-3.5 rounded-full bg-team-mercedes"></span>
+                  <span class="font-semibold text-white">Mercedes</span>
+                  <span class="text-[9px] font-mono px-1.5 py-0.2 rounded bg-team-mercedes/15 text-team-mercedes font-bold">WCC</span>
+                </div>
+                <span class="font-mono font-bold text-white">736 <span class="text-[10px] text-gray-500 font-normal">PTS</span></span>
+              </div>
+              <div class="w-full h-1.5 bg-obsidian-950 rounded-full overflow-hidden">
+                <div class="h-full bg-team-mercedes rounded-full" style="width: 100%;"></div>
+              </div>
+            </div>
+
+            <!-- 2. Ferrari -->
+            <div>
+              <div class="flex items-center justify-between text-xs mb-1.5">
+                <div class="flex items-center space-x-2">
+                  <span class="font-mono font-bold text-gray-400 w-4">2</span>
+                  <span class="w-1 h-3.5 rounded-full bg-team-ferrari"></span>
+                  <span class="font-semibold text-gray-200">Ferrari</span>
+                </div>
+                <span class="font-mono font-bold text-gray-200">545 <span class="text-[10px] text-gray-500 font-normal">PTS</span></span>
+              </div>
+              <div class="w-full h-1.5 bg-obsidian-950 rounded-full overflow-hidden">
+                <div class="h-full bg-team-ferrari rounded-full" style="width: 74.05%;"></div>
+              </div>
+            </div>
+
+            <!-- 3. Red Bull Racing -->
+            <div>
+              <div class="flex items-center justify-between text-xs mb-1.5">
+                <div class="flex items-center space-x-2">
+                  <span class="font-mono font-bold text-gray-400 w-4">3</span>
+                  <span class="w-1 h-3.5 rounded-full bg-team-redbull"></span>
+                  <span class="font-semibold text-gray-200">Red Bull Racing</span>
+                </div>
+                <span class="font-mono font-bold text-gray-200">485 <span class="text-[10px] text-gray-500 font-normal">PTS</span></span>
+              </div>
+              <div class="w-full h-1.5 bg-obsidian-950 rounded-full overflow-hidden">
+                <div class="h-full bg-team-redbull rounded-full" style="width: 65.90%;"></div>
+              </div>
+            </div>
+
+            <!-- 4. McLaren -->
+            <div>
+              <div class="flex items-center justify-between text-xs mb-1.5">
+                <div class="flex items-center space-x-2">
+                  <span class="font-mono font-bold text-gray-400 w-4">4</span>
+                  <span class="w-1 h-3.5 rounded-full bg-team-mclaren"></span>
+                  <span class="font-semibold text-gray-200">McLaren</span>
+                </div>
+                <span class="font-mono font-bold text-gray-200">484 <span class="text-[10px] text-gray-500 font-normal">PTS</span></span>
+              </div>
+              <div class="w-full h-1.5 bg-obsidian-950 rounded-full overflow-hidden">
+                <div class="h-full bg-team-mclaren rounded-full" style="width: 65.76%;"></div>
+              </div>
+            </div>
+
+            <!-- 5. Racing Bulls -->
+            <div>
+              <div class="flex items-center justify-between text-xs mb-1.5">
+                <div class="flex items-center space-x-2">
+                  <span class="font-mono font-bold text-gray-400 w-4">5</span>
+                  <span class="w-1 h-3.5 rounded-full bg-team-racingbulls"></span>
+                  <span class="font-semibold text-gray-200">Racing Bulls</span>
+                </div>
+                <span class="font-mono font-bold text-gray-200">116 <span class="text-[10px] text-gray-500 font-normal">PTS</span></span>
+              </div>
+              <div class="w-full h-1.5 bg-obsidian-950 rounded-full overflow-hidden">
+                <div class="h-full bg-team-racingbulls rounded-full" style="width: 15.76%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 py-2.5 bg-obsidian-950/70 hairline-t flex items-center justify-between text-[10px] font-mono text-gray-500">
+            <span>P3–P4 GAP: 1 PT</span>
+            <span>TOP 5 SHOWN</span>
+          </div>
+        </div>
+
+        <!-- Off-Season Countdown & Key Dates -->
+        <div class="rounded-2xl bg-obsidian-900 hairline p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-[11px] font-mono uppercase tracking-widest text-gray-300 font-semibold">Off-Season Key Dates</h3>
+            <span class="w-2 h-2 rounded-full bg-team-redbull"></span>
+          </div>
+
+          <div class="space-y-3 text-xs">
+            <div class="flex items-start justify-between gap-3 pb-2.5 hairline-b">
+              <div>
+                <p class="font-semibold text-white">Red Bull Restructuring</p>
+                <p class="text-gray-400 text-[11px] mt-0.5">Dual leadership structure begins</p>
+              </div>
+              <span class="font-mono text-[10px] text-team-redbull bg-team-redbull/15 px-2 py-1 rounded shrink-0">JAN 2027</span>
+            </div>
+
+            <div class="flex items-start justify-between gap-3 pb-2.5 hairline-b">
+              <div>
+                <p class="font-semibold text-white">Williams 2027 Launch</p>
+                <p class="text-gray-400 text-[11px] mt-0.5">Season launch &amp; livery reveal</p>
+              </div>
+              <span class="font-mono text-[10px] text-team-williams bg-team-williams/15 px-2 py-1 rounded shrink-0">FEB 08</span>
+            </div>
+
+            <div class="flex items-start justify-between gap-3 pb-2.5 hairline-b">
+              <div>
+                <p class="font-semibold text-white">Ferrari 2027 Challenger Reveal</p>
+                <p class="text-gray-400 text-[11px] mt-0.5">Unveiling date &amp; chassis name set</p>
+              </div>
+              <span class="font-mono text-[10px] text-team-ferrari bg-team-ferrari/15 px-2 py-1 rounded shrink-0">Q1 2027</span>
+            </div>
+
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <p class="font-semibold text-white">2027 Season Opener Countdown</p>
+                <p class="text-gray-400 text-[11px] mt-0.5">Estimated countdown to lights out</p>
+              </div>
+              <span id="opener-countdown" class="font-mono text-[10px] text-team-mercedes bg-team-mercedes/15 px-2 py-1 rounded shrink-0">-- DAYS</span>
+            </div>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+  </main>
+
+  <!-- Clean Editorial Footer -->
+  <footer class="hairline-t bg-obsidian-950 py-6 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-mono text-gray-500">
+      <div class="flex items-center space-x-2">
+        <span class="w-1.5 h-1.5 rounded-full bg-racing"></span>
+        <span>PADDOCK WIRE // DAILY F1 BRIEFING · THU, DEC 17, 2026</span>
+      </div>
+      <div class="flex items-center space-x-4">
+        <span class="hidden sm:inline text-gray-600">Shortcuts: <kbd class="px-1.5 py-0.5 rounded bg-white/5 hairline text-gray-400">/</kbd> Search · <kbd class="px-1.5 py-0.5 rounded bg-white/5 hairline text-gray-400">←</kbd><kbd class="px-1.5 py-0.5 rounded bg-white/5 hairline text-gray-400">→</kbd> Stories</span>
+        <button onclick="resetLocalState()" class="hover:text-gray-300 transition cursor-pointer">Reset Read/Saved</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full Briefing Modal Drawer -->
+  <div id="story-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-md" onclick="closeModalOnBackdrop(event)">
+    <div class="bg-obsidian-900 hairline rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl animate-expand" onclick="event.stopPropagation()">
+      <!-- Modal Header -->
+      <div id="modal-accent-bar" class="h-1 w-full bg-racing"></div>
+      <div class="px-6 py-4 bg-obsidian-850 hairline-b flex items-center justify-between">
+        <div class="flex items-center space-x-2.5">
+          <span id="modal-rank" class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-white/10 text-white">#01</span>
+          <span id="modal-category" class="font-mono text-[11px] uppercase tracking-wider text-gray-300 font-semibold">Team Moves</span>
+          <span id="modal-breaking" class="hidden font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-racing text-white uppercase tracking-wider">Breaking</span>
+        </div>
+        <div class="flex items-center space-x-2">
+          <button id="modal-bookmark-btn" class="p-1.5 rounded-lg text-gray-400 hover:text-amber-400 hover:bg-white/10 transition cursor-pointer" title="Bookmark story">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+            </svg>
+          </button>
+          <button onclick="closeStoryModal()" class="p-1.5 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition cursor-pointer" aria-label="Close briefing">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal Content -->
+      <div class="p-6 sm:p-7 space-y-5 max-h-[72vh] overflow-y-auto">
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-mono text-gray-400">
+          <span id="modal-timestamp">15h ago</span>
+          <span>•</span>
+          <span id="modal-readtime">2 MIN READ</span>
+          <span>•</span>
+          <span>THU, DEC 17, 2026</span>
+        </div>
+
+        <h2 id="modal-title" class="text-xl sm:text-2xl font-extrabold text-white leading-snug tracking-tight"></h2>
+
+        <p id="modal-summary" class="text-sm sm:text-base text-gray-200 leading-relaxed pl-4 border-l-2 border-racing"></p>
+
+        <!-- Key Takeaway Summary Box -->
+        <div class="rounded-xl bg-obsidian-950 hairline p-4 space-y-2.5">
+          <div class="text-[10px] font-mono uppercase tracking-widest text-team-mercedes font-semibold">Briefing Key Takeaways</div>
+          <ul id="modal-bullets" class="text-xs sm:text-sm text-gray-300 space-y-2 list-disc list-inside leading-relaxed"></ul>
+        </div>
+      </div>
+
+      <!-- Modal Footer Nav -->
+      <div class="px-6 py-4 bg-obsidian-950 hairline-t flex items-center justify-between">
+        <button id="modal-prev-btn" class="px-3.5 py-2 rounded-xl bg-obsidian-900 hover:bg-obsidian-800 hairline text-xs font-mono text-gray-300 hover:text-white transition cursor-pointer">
+          ← Prev
+        </button>
+        <span class="text-[11px] font-mono text-team-mercedes flex items-center gap-1.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-team-mercedes"></span>
+          Marked Read
+        </span>
+        <button id="modal-next-btn" class="px-3.5 py-2 rounded-xl bg-obsidian-900 hover:bg-obsidian-800 hairline text-xs font-mono text-gray-300 hover:text-white transition cursor-pointer">
+          Next →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Export HTML Modal (Copy + Download) -->
+  <div id="export-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md" onclick="if(event.target===this) closeExportModal()">
+    <div class="bg-obsidian-900 hairline rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl animate-expand">
+      <div class="px-6 py-4 bg-obsidian-850 hairline-b flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h3 class="text-sm font-bold text-white">Export Standalone HTML</h3>
+          <p class="text-[11px] font-mono text-gray-400">paddock-wire-2026-12-17.html · Self-contained single file</p>
+        </div>
+        <div class="flex items-center space-x-2">
+          <button onclick="downloadHtmlFile()" class="px-3 py-1.5 rounded-lg bg-obsidian-900 hover:bg-obsidian-800 hairline text-white text-xs font-mono font-semibold transition cursor-pointer">
+            Download .html
+          </button>
+          <button onclick="copySourceCode()" class="px-3.5 py-1.5 rounded-lg bg-racing hover:bg-red-700 text-white text-xs font-mono font-semibold transition cursor-pointer">
+            Copy Source
+          </button>
+          <button onclick="closeExportModal()" class="p-1.5 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition cursor-pointer">
+            ✕
+          </button>
+        </div>
+      </div>
+      <div class="p-4 bg-obsidian-950">
+        <textarea id="source-code-area" readonly class="w-full h-80 bg-obsidian-950 text-gray-300 font-mono text-[11px] leading-relaxed p-3 rounded-xl hairline focus:outline-none resize-none"></textarea>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 bg-obsidian-850 hairline text-white px-4 py-3 rounded-xl shadow-2xl flex items-center space-x-2.5 text-xs font-mono pointer-events-none">
+    <span class="w-2 h-2 rounded-full bg-team-mercedes"></span>
+    <span id="toast-message">Action completed</span>
+  </div>
+
+  <script>
+    // Exact 10 Verified Formula 1 Stories — Thursday, December 17, 2026 (Edition #351)
+    const STORIES = [
+      {
+        id: 1,
+        rank: "01",
+        isLead: true,
+        isBreaking: true,
+        category: "Team Moves",
+        teamAccent: "#E8002D",
+        teamLabel: "Ferrari",
+        timeAgo: "15h ago",
+        readTime: "2 min read",
+        title: "Ferrari Reveals 2027 Challenger Launch Date & Name Amid Leadership Search",
+        summary: "Following Fred Vasseur's resignation, Ferrari has officially revealed the launch date and name of its 2027 Formula 1 challenger while CEO Benedetto Vigna oversees the team in the interim.",
+        chips: ["2027 Challenger", "Fred Vasseur Exit", "Interim CEO Vigna"],
+        bullets: [
+          "Ferrari officially locked in the unveiling date and chassis name for its 2027 Formula 1 challenger despite ongoing off-track transition.",
+          "CEO Benedetto Vigna continues to oversee daily Scuderia operations on an interim basis following Fred Vasseur's resignation.",
+          "Winter development milestones in Maranello remain on schedule while the executive board conducts a parallel search for a permanent Team Principal."
+        ]
+      },
+      {
+        id: 2,
+        rank: "02",
+        isLead: false,
+        isBreaking: true,
+        category: "Team Moves",
+        teamAccent: "#E8002D",
+        teamLabel: "Ferrari",
+        timeAgo: "15h ago",
+        readTime: "3 min read",
+        title: "Ferrari Outlines Key Qualities Required for Next Team Principal",
+        summary: "Maranello has laid out the profile it wants in Vasseur's successor, aiming to appoint a new Team Principal by the end of January amid speculation linking Christian Horner, Andrea Stella, and Antonello Coletta.",
+        chips: ["Jan 2027 Target", "Succession Plan", "Paddock Candidates"],
+        bullets: [
+          "Ferrari's board defined the core leadership qualities sought in Fred Vasseur's replacement to stabilize the team heading into 2027.",
+          "Maranello aims to complete the appointment process before the end of January ahead of pre-season testing.",
+          "Paddock speculation continues to link high-profile names including Christian Horner, Andrea Stella, and Antonello Coletta."
+        ]
+      },
+      {
+        id: 3,
+        rank: "03",
+        isLead: false,
+        isBreaking: false,
+        category: "Team Moves",
+        teamAccent: "#FF8000",
+        teamLabel: "McLaren",
+        timeAgo: "1d ago",
+        readTime: "2 min read",
+        title: "McLaren Confirms Gianpiero Lambiase as Chief Racing Officer",
+        summary: "Longtime Max Verstappen race engineer Gianpiero Lambiase departs Red Bull after 11 years to join McLaren as Chief Racing Officer, relieving Andrea Stella of interim duties ahead of 2027.",
+        chips: ["McLaren Racing", "11 Years at Red Bull", "Chief Racing Officer"],
+        bullets: [
+          "Gianpiero Lambiase ends an 11-year tenure at Red Bull Racing—most famously engineering Max Verstappen—to take on a senior executive trackside role at McLaren.",
+          "In his new capacity as Chief Racing Officer, Lambiase will oversee race operations and performance delivery.",
+          "The appointment relieves McLaren Team Principal Andrea Stella of interim racing duties heading into the 2027 campaign."
+        ]
+      },
+      {
+        id: 4,
+        rank: "04",
+        isLead: false,
+        isBreaking: false,
+        category: "Team Moves",
+        teamAccent: "#3671C6",
+        teamLabel: "Red Bull",
+        timeAgo: "1d ago",
+        readTime: "2 min read",
+        title: "Red Bull Restructuring Takes Effect January 2027 After Lambiase Exit",
+        summary: "Following Lambiase's departure, Red Bull Racing confirms a dual leadership approach pairing internal race-engineering continuity with external strategic appointments starting next month.",
+        chips: ["Jan 2027", "Dual Leadership", "Milton Keynes"],
+        bullets: [
+          "Red Bull Racing formally implements a reorganized trackside management structure effective January 2027.",
+          "The team opted for a dual leadership model to preserve internal race-engineering continuity alongside Max Verstappen.",
+          "External strategic appointments will complement internal promotions as Red Bull prepares to close its 1-point gap to McLaren and challenge Ferrari and Mercedes."
+        ]
+      },
+      {
+        id: 5,
+        rank: "05",
+        isLead: false,
+        isBreaking: false,
+        category: "Driver News",
+        teamAccent: "#27F4D2",
+        teamLabel: "Mercedes",
+        timeAgo: "16h ago",
+        readTime: "2 min read",
+        title: "Why Kimi Antonelli Felt His First Win Unlocked a Championship Level",
+        summary: "The 2026 World Drivers' Champion—F1's youngest ever—reflects on the breakthrough victory that propelled him and Mercedes (736 pts) to a historic double in 2026.",
+        chips: ["2026 Champion", "Mercedes 736 pts", "Youngest Ever"],
+        bullets: [
+          "Reigning 2026 World Drivers' Champion Kimi Antonelli pinpointed his maiden Grand Prix win as the psychological turning point of his title campaign.",
+          "That breakthrough victory unlocked a consistent, championship-caliber level across the remainder of the season.",
+          "Antonelli's surge powered Mercedes to a commanding Constructors' crown with 736 points, completing a historic 2026 double."
+        ]
+      },
+      {
+        id: 6,
+        rank: "06",
+        isLead: false,
+        isBreaking: false,
+        category: "Driver News",
+        teamAccent: "#E8002D",
+        teamLabel: "Ferrari",
+        timeAgo: "22h ago",
+        readTime: "2 min read",
+        title: "Leclerc & Hamilton Pay Tribute to Departing Ferrari Boss Fred Vasseur",
+        summary: "Both Ferrari drivers share heartfelt reactions to Vasseur's exit after four seasons in charge, while Maranello works to resolve the pair's 2026 on-track clashes heading into 2027.",
+        chips: ["Leclerc & Hamilton", "4 Seasons", "2027 Reset"],
+        bullets: [
+          "Charles Leclerc and Lewis Hamilton both delivered heartfelt public tributes thanking Fred Vasseur following his four-season spell leading Ferrari.",
+          "The departure comes after a high-pressure 2026 season marked by several tense on-track clashes between the teammates.",
+          "Maranello leadership is prioritizing clear operational alignment between Leclerc and Hamilton ahead of the 2027 opener."
+        ]
+      },
+      {
+        id: 7,
+        rank: "07",
+        isLead: false,
+        isBreaking: false,
+        category: "2027 Prep",
+        teamAccent: "#229971",
+        teamLabel: "Aston Martin",
+        timeAgo: "1d ago",
+        readTime: "2 min read",
+        title: "Honda President Targets Major Aston Martin Comeback for 2027",
+        summary: "After a challenging debut partnership season, Honda's new president vows aggressive off-season development, stating the manufacturer is 'vigorously preparing' for a 2027 turnaround.",
+        chips: ["Honda Power", "Aston Martin", "2027 Turnaround"],
+        bullets: [
+          "Honda's new president publicly backed an aggressive winter engineering push to turn around the Aston Martin works partnership in 2027.",
+          "Following a difficult 2026 debut season together, the power unit division confirmed it is \"vigorously preparing\" reliability and performance upgrades.",
+          "Close integration between Sakura and Silverstone remains the central focus ahead of 2027 pre-season running."
+        ]
+      },
+      {
+        id: 8,
+        rank: "08",
+        isLead: false,
+        isBreaking: false,
+        category: "Technical & FIA",
+        teamAccent: "#A855F7",
+        teamLabel: "FIA ICA",
+        timeAgo: "1d ago",
+        readTime: "2 min read",
+        title: "FIA International Court of Appeal Dismisses Tsunoda-Bortoleto Penalty Appeal",
+        summary: "The FIA International Court of Appeal rules the appeal admissible but dismisses it on the merits, preserving Yuki Tsunoda's 10th-place finish over Audi's Gabriel Bortoleto (11th).",
+        chips: ["FIA Ruling", "Tsunoda P10", "Bortoleto P11"],
+        bullets: [
+          "The FIA International Court of Appeal determined the penalty appeal was procedurally admissible before ruling against it on the merits.",
+          "The final classification stands unchanged: Yuki Tsunoda retains 10th place and the final championship point.",
+          "Audi's Gabriel Bortoleto remains officially classified in 11th place, closing the dispute ahead of the 2027 season."
+        ]
+      },
+      {
+        id: 9,
+        rank: "09",
+        isLead: false,
+        isBreaking: false,
+        category: "2027 Prep",
+        teamAccent: "#64C4FF",
+        teamLabel: "Williams",
+        timeAgo: "2d ago",
+        readTime: "2 min read",
+        title: "Williams Announces 2027 Season Launch & Livery Reveal Date",
+        summary: "Williams becomes one of the first teams to lock in its pre-season calendar, setting the stage for its 2027 car unveiling as winter development ramps up across the grid.",
+        chips: ["Livery Reveal", "Pre-Season", "Grove"],
+        bullets: [
+          "Williams became one of the first teams on the 2027 grid to officially confirm its season launch and livery reveal date.",
+          "The early calendar announcement sets the tone for winter media and testing preparations across the paddock.",
+          "Development teams in Grove continue pushing toward 2027 chassis homologation milestones."
+        ]
+      },
+      {
+        id: 10,
+        rank: "10",
+        isLead: false,
+        isBreaking: false,
+        category: "Off-Track",
+        teamAccent: "#F59E0B",
+        teamLabel: "F1 Academy",
+        timeAgo: "1d ago",
+        readTime: "2 min read",
+        title: "LEGO Continues Partnership With Kosterman for 2027 F1 Academy Season",
+        summary: "LEGO extends its F1 Academy backing with Kosterman into 2027 alongside Stefano Domenicali's year-end letter thanking fans for a record-breaking 2026 campaign.",
+        chips: ["LEGO Partnership", "F1 Academy", "Domenicali Letter"],
+        bullets: [
+          "LEGO confirmed it will continue its F1 Academy partnership with Kosterman through the 2027 season.",
+          "The commercial renewal coincides with Formula 1 CEO Stefano Domenicali's year-end open letter to fans worldwide.",
+          "Domenicali highlighted record-breaking engagement and attendance across the 2026 campaign while looking ahead to 2027."
+        ]
+      }
+    ];
+
+    // Persistent Local Storage Keys
+    const READ_KEY = "paddock_wire_read_2026_12_17";
+    const BOOKMARK_KEY = "paddock_wire_bookmarks_2026_12_17";
+
+    // App State
+    let activeCategory = "ALL";
+    let searchQuery = "";
+    let viewMode = "editorial"; // "editorial" | "compact"
+    let hideRead = false;
+    let readIds = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
+    let bookmarkedIds = new Set(JSON.parse(localStorage.getItem(BOOKMARK_KEY) || "[]"));
+    let expandedIds = new Set();
+    let currentModalStoryId = null;
+
+    // DOM Elements
+    const heroContainer = document.getElementById("featured-hero-container");
+    const feedList = document.getElementById("news-feed-list");
+    const emptyState = document.getElementById("empty-state");
+    const resultsCount = document.getElementById("results-count");
+    const readPill = document.getElementById("read-pill");
+    const topProgressBar = document.getElementById("top-progress-bar");
+    const sidebarProgressBar = document.getElementById("sidebar-progress-bar");
+    const sidebarProgressText = document.getElementById("sidebar-progress-text");
+    const metricSaved = document.getElementById("metric-saved");
+    const bookmarksFilterLabel = document.getElementById("bookmarks-filter-label");
+    const searchInput = document.getElementById("search-input");
+    const searchHotkey = document.getElementById("search-hotkey");
+    const clearSearchBtn = document.getElementById("clear-search");
+
+    // Persistence Helpers
+    function saveState() {
+      localStorage.setItem(READ_KEY, JSON.stringify([...readIds]));
+      localStorage.setItem(BOOKMARK_KEY, JSON.stringify([...bookmarkedIds]));
+      updateMetrics();
+    }
+
+    function updateMetrics() {
+      const readCount = readIds.size;
+      const total = STORIES.length;
+      const storyMetric = document.getElementById("metric-stories");
+      if (storyMetric) storyMetric.textContent = total;
+      const pct = Math.round((readCount / total) * 100);
+
+      readPill.textContent = `${readCount} / ${total} READ`;
+      topProgressBar.style.width = `${pct}%`;
+      sidebarProgressBar.style.width = `${pct}%`;
+      sidebarProgressText.textContent = `${pct}%`;
+      metricSaved.textContent = `${bookmarkedIds.size}`;
+      bookmarksFilterLabel.textContent = `Bookmarks (${bookmarkedIds.size})`;
+    }
+
+    // Countdown calculation (estimated March 14, 2027 opener from Dec 17, 2026)
+    function updateCountdown() {
+      const today = new Date("2026-12-17T10:00:00Z");
+      const target = new Date("2027-03-14T00:00:00Z");
+      const days = Math.max(0, Math.ceil((target - today) / (1000 * 60 * 60 * 24)));
+      const el = document.getElementById("opener-countdown");
+      if (el) el.textContent = `~${days} DAYS`;
+    }
+
+    // Filtering
+    function getFilteredStories() {
+      return STORIES.filter(story => {
+        if (hideRead && readIds.has(story.id)) return false;
+
+        let matchesCat = true;
+        if (activeCategory === "BOOKMARKS") {
+          matchesCat = bookmarkedIds.has(story.id);
+        } else if (activeCategory !== "ALL") {
+          matchesCat = activeCategory === "F1" ? story.category !== "Off-Track" : story.category === activeCategory;
+        }
+
+        const q = searchQuery.trim().toLowerCase();
+        const matchesSearch = !q ||
+          story.title.toLowerCase().includes(q) ||
+          story.summary.toLowerCase().includes(q) ||
+          story.category.toLowerCase().includes(q) ||
+          story.teamLabel.toLowerCase().includes(q) ||
+          story.chips.some(c => c.toLowerCase().includes(q));
+
+        return matchesCat && matchesSearch;
+      });
+    }
+
+    // Render Hero Lead Card (#01)
+    function renderHero(filtered) {
+      const lead = filtered.find(s => s.isLead);
+      if (!lead || viewMode === "compact") {
+        heroContainer.innerHTML = "";
+        return;
+      }
+
+      const isRead = readIds.has(lead.id);
+      const isSaved = bookmarkedIds.has(lead.id);
+
+      heroContainer.innerHTML = `
+        <article class="relative rounded-2xl bg-obsidian-900 hairline p-6 sm:p-8 overflow-hidden shadow-2xl transition-all group"
+          style="background-image: radial-gradient(circle at 92% 10%, rgba(232,0,45,0.22), transparent 48%), radial-gradient(circle at 8% 100%, rgba(225,6,0,0.08), transparent 40%);">
+          <!-- Top Crimson Accent Bar -->
+          <div class="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-team-ferrari via-racing to-transparent"></div>
+
+          <!-- Meta Row -->
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div class="flex items-center flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md text-[10px] font-mono font-bold uppercase tracking-wider bg-racing text-white inline-flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-white live-dot"></span>
+                Breaking Lead
+              </span>
+              <span class="px-2.5 py-1 rounded-md text-[10px] font-mono font-semibold uppercase tracking-wider bg-white/10 text-gray-200 hairline">
+                ${lead.category}
+              </span>
+              <span class="font-mono text-[11px] text-gray-400">#${lead.rank}</span>
+            </div>
+            <div class="flex items-center gap-3 text-[11px] font-mono text-gray-400">
+              <span>${lead.timeAgo}</span>
+              <span>•</span>
+              <span>${lead.readTime}</span>
+            </div>
+          </div>
+
+          <!-- Title & Summary -->
+          <h2 onclick="openStoryModal(${lead.id})" class="text-2xl sm:text-3xl font-black text-white tracking-tight leading-tight mb-3 group-hover:text-red-400 transition cursor-pointer">
+            ${lead.title}
+          </h2>
+          <p class="text-sm sm:text-base text-gray-300 leading-relaxed mb-5 max-w-3xl">
+            ${lead.summary}
+          </p>
+
+          <!-- Key Takeaway Chips -->
+          <div class="flex flex-wrap items-center gap-2 mb-6">
+            ${lead.chips.map(chip => `
+              <span class="px-2.5 py-1 rounded-lg bg-obsidian-950/70 hairline text-[11px] font-mono text-gray-300">
+                ${chip}
+              </span>
+            `).join("")}
+          </div>
+
+          <!-- Action Footer -->
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-4 hairline-t">
+            <div class="flex items-center gap-2">
+              <button onclick="toggleRead(${lead.id}, event)" class="px-3 py-1.5 rounded-xl bg-obsidian-950/80 hover:bg-obsidian-800 hairline text-[11px] font-mono text-gray-300 hover:text-white transition cursor-pointer">
+                ${isRead ? '✓ Read' : 'Mark Read'}
+              </button>
+              <button onclick="toggleBookmark(${lead.id}, event)" class="px-3 py-1.5 rounded-xl bg-obsidian-950/80 hover:bg-obsidian-800 hairline text-[11px] font-mono ${isSaved ? 'text-amber-400 border-amber-400/40' : 'text-gray-300 hover:text-amber-400'} transition inline-flex items-center gap-1.5 cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                </svg>
+                ${isSaved ? 'Saved' : 'Save'}
+              </button>
+            </div>
+            <button onclick="openStoryModal(${lead.id})" class="px-4 py-2 rounded-xl bg-racing hover:bg-red-700 text-white text-xs font-mono font-bold transition inline-flex items-center gap-2 shadow-lg shadow-racing/25 cursor-pointer">
+              <span>Read Full Briefing</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    // Render Story Feed (Editorial List or Compact Wire Grid)
+    function renderFeed() {
+      const filtered = getFilteredStories();
+      renderHero(filtered);
+
+      resultsCount.textContent = `Showing ${filtered.length} of ${STORIES.length} stories`;
+
+      if (filtered.length === 0) {
+        feedList.innerHTML = "";
+        feedList.className = "";
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+
+      if (viewMode === "compact") {
+        feedList.className = "grid grid-cols-1 md:grid-cols-2 gap-3.5";
+        feedList.innerHTML = filtered.map(story => {
+          const isRead = readIds.has(story.id);
+          const isSaved = bookmarkedIds.has(story.id);
+          return `
+            <article class="relative rounded-xl bg-obsidian-900 hover:bg-obsidian-850 hairline overflow-hidden transition flex flex-col justify-between ${isRead ? 'opacity-65' : ''}">
+              <div class="absolute left-0 top-0 bottom-0 w-1" style="background-color: ${story.teamAccent};"></div>
+              <div class="p-4 pl-5 flex flex-col h-full justify-between gap-3">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-2">
+                    <div class="flex items-center gap-2">
+                      <span class="font-mono text-xs font-bold text-gray-400">#${story.rank}</span>
+                      <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded bg-white/5 text-gray-300">
+                        ${story.category}
+                      </span>
+                      ${story.isBreaking ? `<span class="text-[9px] font-mono font-bold uppercase px-1.5 py-0.5 rounded bg-racing text-white">BRK</span>` : ''}
+                    </div>
+                    <button onclick="toggleBookmark(${story.id}, event)" class="text-gray-500 hover:text-amber-400 transition cursor-pointer" title="Bookmark">
+                      <svg class="w-3.5 h-3.5 ${isSaved ? 'text-amber-400' : ''}" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <h3 onclick="openStoryModal(${story.id})" class="text-sm font-bold text-white hover:text-red-400 transition leading-snug cursor-pointer">
+                    ${story.title}
+                  </h3>
+                </div>
+                <div class="flex items-center justify-between pt-2.5 hairline-t text-[10px] font-mono text-gray-500">
+                  <span>${story.timeAgo} · ${story.teamLabel}</span>
+                  <div class="flex items-center gap-2.5">
+                    <button onclick="toggleRead(${story.id}, event)" class="${isRead ? 'text-gray-500' : 'text-team-mercedes'} hover:text-white transition cursor-pointer">
+                      ${isRead ? '✓ Read' : '● Unread'}
+                    </button>
+                    <button onclick="openStoryModal(${story.id})" class="text-white hover:text-racing font-semibold transition cursor-pointer">Open →</button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+        return;
+      }
+
+      // Editorial Feed View
+      feedList.className = "space-y-3.5";
+      feedList.innerHTML = filtered.map(story => {
+        const isRead = readIds.has(story.id);
+        const isSaved = bookmarkedIds.has(story.id);
+        const isExpanded = expandedIds.has(story.id);
+
+        return `
+          <article class="relative rounded-2xl bg-obsidian-900 hover:bg-obsidian-850 hairline overflow-hidden transition-all ${isRead ? 'opacity-70' : ''}">
+            <!-- Color-coded Team/Topic Left Accent Bar -->
+            <div class="absolute left-0 top-0 bottom-0 w-1" style="background-color: ${story.teamAccent};"></div>
+
+            <div class="p-4 sm:p-5 pl-5 sm:pl-6">
+              <div class="flex items-start gap-3.5 sm:gap-4">
+                <!-- Crisp Rank Numeral -->
+                <div class="shrink-0 w-9 h-9 rounded-xl bg-obsidian-950 hairline flex items-center justify-center font-mono text-xs font-bold text-gray-300">
+                  ${story.rank}
+                </div>
+
+                <!-- Card Body -->
+                <div class="flex-1 min-w-0">
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                    <div class="flex items-center flex-wrap gap-2">
+                      <span class="px-2 py-0.5 rounded text-[10px] font-mono font-semibold uppercase tracking-wider bg-white/5 text-gray-300 hairline">
+                        ${story.category}
+                      </span>
+                      ${story.isBreaking ? `<span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold uppercase tracking-wider bg-racing text-white">Breaking</span>` : ''}
+                      <span class="text-[11px] font-mono text-gray-500">${story.timeAgo}</span>
+                    </div>
+
+                    <!-- Read & Bookmark Controls -->
+                    <div class="flex items-center gap-1.5">
+                      <button
+                        onclick="toggleBookmark(${story.id}, event)"
+                        title="${isSaved ? 'Remove bookmark' : 'Bookmark story'}"
+                        class="p-1.5 rounded-lg bg-obsidian-950 hover:bg-obsidian-800 hairline transition cursor-pointer ${isSaved ? 'text-amber-400' : 'text-gray-500 hover:text-amber-400'}"
+                      >
+                        <svg class="w-3.5 h-3.5" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                        </svg>
+                      </button>
+                      <button
+                        onclick="toggleRead(${story.id}, event)"
+                        class="px-2 py-1 rounded-lg text-[10px] font-mono transition cursor-pointer ${isRead ? 'bg-white/5 text-gray-500 hover:text-gray-300' : 'bg-team-mercedes/10 text-team-mercedes hover:bg-team-mercedes/20'}"
+                      >
+                        ${isRead ? '✓ READ' : '● NEW'}
+                      </button>
+                    </div>
+                  </div>
+
+                  <h3 onclick="openStoryModal(${story.id})" class="text-base sm:text-lg font-bold text-white hover:text-red-400 transition leading-snug mb-1.5 cursor-pointer">
+                    ${story.title}
+                  </h3>
+
+                  <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                    ${story.summary}
+                  </p>
+
+                  <!-- Inline Quick-Expand 3-Bullet Accordion -->
+                  ${isExpanded ? `
+                    <div class="mt-4 pt-3.5 hairline-t animate-expand">
+                      <div class="rounded-xl bg-obsidian-950 hairline p-3.5 space-y-2">
+                        <div class="text-[10px] font-mono uppercase tracking-widest text-team-mercedes font-semibold">3-Bullet Briefing Summary</div>
+                        <ul class="text-xs text-gray-300 space-y-1.5 list-disc list-inside leading-relaxed">
+                          ${story.bullets.map(b => `<li>${b}</li>`).join("")}
+                        </ul>
+                      </div>
+                    </div>
+                  ` : ''}
+
+                  <!-- Card Footer Actions -->
+                  <div class="mt-3.5 pt-2.5 hairline-t flex items-center justify-between text-[11px] font-mono">
+                    <span class="text-gray-500">${story.teamLabel} · ${story.readTime}</span>
+                    <div class="flex items-center space-x-3">
+                      ${story.url ? `<a href="${story.url}" target="_blank" rel="noopener noreferrer" class="text-team-mercedes hover:text-white transition">Source ↗</a>` : ''}
+                      <button onclick="toggleAccordion(${story.id})" class="text-gray-300 hover:text-white transition cursor-pointer">
+                        ${isExpanded ? '− Hide Summary' : '+ Quick Expand'}
+                      </button>
+                      <button onclick="openStoryModal(${story.id})" class="text-racing hover:text-red-400 font-semibold transition cursor-pointer">
+                        Full Briefing →
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // Interactions
+    function toggleAccordion(id) {
+      if (expandedIds.has(id)) {
+        expandedIds.delete(id);
+      } else {
+        expandedIds.add(id);
+        readIds.add(id);
+        saveState();
+      }
+      renderFeed();
+    }
+
+    function toggleRead(id, e) {
+      if (e) e.stopPropagation();
+      if (readIds.has(id)) {
+        readIds.delete(id);
+      } else {
+        readIds.add(id);
+      }
+      saveState();
+      renderFeed();
+    }
+
+    function toggleBookmark(id, e) {
+      if (e) e.stopPropagation();
+      if (bookmarkedIds.has(id)) {
+        bookmarkedIds.delete(id);
+        showToast("Removed from bookmarks");
+      } else {
+        bookmarkedIds.add(id);
+        showToast("Story saved to bookmarks");
+      }
+      saveState();
+      renderFeed();
+      if (currentModalStoryId === id) {
+        updateModalBookmarkIcon(id);
+      }
+    }
+
+    function markAllRead() {
+      STORIES.forEach(s => readIds.add(s.id));
+      saveState();
+      renderFeed();
+      showToast("All 10 stories marked as read");
+    }
+
+    function resetLocalState() {
+      readIds.clear();
+      bookmarkedIds.clear();
+      saveState();
+      renderFeed();
+      showToast("Read & bookmark history reset");
+    }
+
+    function toggleHideRead() {
+      hideRead = !hideRead;
+      const btn = document.getElementById("hide-read-toggle");
+      const dot = document.getElementById("hide-read-dot");
+      if (hideRead) {
+        btn.classList.add("text-white", "bg-obsidian-800");
+        dot.classList.remove("bg-gray-600");
+        dot.classList.add("bg-team-mercedes");
+      } else {
+        btn.classList.remove("text-white", "bg-obsidian-800");
+        dot.classList.add("bg-gray-600");
+        dot.classList.remove("bg-team-mercedes");
+      }
+      renderFeed();
+    }
+
+    function setViewMode(mode) {
+      viewMode = mode;
+      const edBtn = document.getElementById("view-editorial-btn");
+      const cpBtn = document.getElementById("view-compact-btn");
+      if (mode === "editorial") {
+        edBtn.className = "px-2.5 py-1.5 rounded-lg text-[11px] font-mono font-semibold flex items-center gap-1.5 transition cursor-pointer bg-white/10 text-white";
+        cpBtn.className = "px-2.5 py-1.5 rounded-lg text-[11px] font-mono font-semibold flex items-center gap-1.5 transition cursor-pointer text-gray-400 hover:text-white";
+      } else {
+        cpBtn.className = "px-2.5 py-1.5 rounded-lg text-[11px] font-mono font-semibold flex items-center gap-1.5 transition cursor-pointer bg-white/10 text-white";
+        edBtn.className = "px-2.5 py-1.5 rounded-lg text-[11px] font-mono font-semibold flex items-center gap-1.5 transition cursor-pointer text-gray-400 hover:text-white";
+      }
+      renderFeed();
+    }
+
+    // Full Briefing Modal Controls
+    function updateModalBookmarkIcon(id) {
+      const btn = document.getElementById("modal-bookmark-btn");
+      const isSaved = bookmarkedIds.has(id);
+      btn.className = `p-1.5 rounded-lg hover:bg-white/10 transition cursor-pointer ${isSaved ? 'text-amber-400' : 'text-gray-400 hover:text-amber-400'}`;
+      btn.querySelector("svg").setAttribute("fill", isSaved ? "currentColor" : "none");
+      btn.onclick = (e) => toggleBookmark(id, e);
+    }
+
+    function openStoryModal(id) {
+      const story = STORIES.find(s => s.id === id);
+      if (!story) return;
+
+      currentModalStoryId = id;
+      readIds.add(id);
+      saveState();
+      renderFeed();
+
+      document.getElementById("modal-accent-bar").style.backgroundColor = story.teamAccent;
+      document.getElementById("modal-rank").textContent = `#${story.rank}`;
+      document.getElementById("modal-category").textContent = story.category;
+      const brk = document.getElementById("modal-breaking");
+      if (story.isBreaking) brk.classList.remove("hidden");
+      else brk.classList.add("hidden");
+
+      document.getElementById("modal-timestamp").textContent = story.timeAgo;
+      document.getElementById("modal-readtime").textContent = story.readTime.toUpperCase();
+      document.getElementById("modal-title").textContent = story.title;
+      document.getElementById("modal-summary").textContent = story.summary;
+      document.getElementById("modal-bullets").innerHTML = story.bullets.map(b => `<li>${b}</li>`).join("");
+      updateModalBookmarkIcon(id);
+
+      const prevBtn = document.getElementById("modal-prev-btn");
+      const nextBtn = document.getElementById("modal-next-btn");
+      prevBtn.disabled = id === 1;
+      prevBtn.style.opacity = id === 1 ? "0.35" : "1";
+      prevBtn.onclick = () => { if (id > 1) openStoryModal(id - 1); };
+      nextBtn.disabled = id === STORIES.length;
+      nextBtn.style.opacity = id === STORIES.length ? "0.35" : "1";
+      nextBtn.onclick = () => { if (id < STORIES.length) openStoryModal(id + 1); };
+
+      const modal = document.getElementById("story-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeStoryModal() {
+      const modal = document.getElementById("story-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.style.overflow = "";
+      currentModalStoryId = null;
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target === document.getElementById("story-modal")) {
+        closeStoryModal();
+      }
+    }
+
+    // Export HTML Modal (Copy + Download)
+    function openExportModal() {
+      const textarea = document.getElementById("source-code-area");
+      textarea.value = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      const modal = document.getElementById("export-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeExportModal() {
+      const modal = document.getElementById("export-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function copySourceCode() {
+      const textarea = document.getElementById("source-code-area");
+      textarea.select();
+      document.execCommand("copy");
+      showToast("Standalone HTML copied to clipboard");
+    }
+
+    function downloadHtmlFile() {
+      const html = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "paddock-wire-2026-12-17.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Downloaded paddock-wire-2026-12-17.html");
+    }
+
+    // Toast Notification
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toast-message").textContent = msg;
+      toast.classList.remove("translate-y-20", "opacity-0");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add("translate-y-20", "opacity-0");
+      }, 2400);
+    }
+
+    // Category Filter Buttons
+    document.querySelectorAll(".filter-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-pill").forEach(p => {
+          p.classList.remove("bg-racing", "text-white", "shadow-sm", "shadow-racing/30");
+          p.classList.add("bg-obsidian-900", "hairline");
+          if (p.getAttribute("data-category") === "BOOKMARKS") {
+            p.classList.add("text-amber-400");
+          } else {
+            p.classList.add("text-gray-400");
+          }
+        });
+        btn.classList.remove("bg-obsidian-900", "text-gray-400", "text-amber-400", "hairline");
+        btn.classList.add("bg-racing", "text-white", "shadow-sm", "shadow-racing/30");
+
+        activeCategory = btn.getAttribute("data-category");
+        renderFeed();
+      });
+    });
+
+    // Search Handling
+    searchInput.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      const hasText = searchQuery.length > 0;
+      clearSearchBtn.classList.toggle("hidden", !hasText);
+      searchHotkey.classList.toggle("hidden", hasText);
+      renderFeed();
+    });
+
+    function clearSearch() {
+      searchQuery = "";
+      searchInput.value = "";
+      clearSearchBtn.classList.add("hidden");
+      searchHotkey.classList.remove("hidden");
+      renderFeed();
+    }
+
+    function resetFilters() {
+      clearSearch();
+      if (hideRead) toggleHideRead();
+      document.querySelector('.filter-pill[data-category="ALL"]').click();
+    }
+
+    // Keyboard Shortcuts
+    document.addEventListener("keydown", (e) => {
+      const tag = document.activeElement.tagName;
+      if (e.key === "/" && tag !== "INPUT" && tag !== "TEXTAREA") {
+        e.preventDefault();
+        searchInput.focus();
+      } else if (e.key === "Escape") {
+        if (!document.getElementById("story-modal").classList.contains("hidden")) {
+          closeStoryModal();
+        } else if (!document.getElementById("export-modal").classList.contains("hidden")) {
+          closeExportModal();
+        } else if (searchQuery) {
+          clearSearch();
+          searchInput.blur();
+        }
+      } else if (currentModalStoryId !== null) {
+        if (e.key === "ArrowRight" && currentModalStoryId < STORIES.length) {
+          openStoryModal(currentModalStoryId + 1);
+        } else if (e.key === "ArrowLeft" && currentModalStoryId > 1) {
+          openStoryModal(currentModalStoryId - 1);
+        }
+      }
+    });
+
+    // Load the daily generated RSS edition when available. The bundled stories remain a useful fallback.
+    fetch("data/news.json", { cache: "no-store" }).then(response => {
+      if (!response.ok) throw new Error("News feed unavailable");
+      return response.json();
+    }).then(data => {
+      if (Array.isArray(data.stories) && data.stories.length) {
+        STORIES.splice(0, STORIES.length, ...data.stories);
+        const edition = document.querySelector("title");
+        if (edition && data.updated_at) edition.textContent = `Paddock Wire — Daily F1 Briefing | ${new Date(data.updated_at).toLocaleDateString()}`;
+      }
+      updateMetrics();
+      renderFeed();
+    }).catch(() => {});
+
+    // Boot
+    updateCountdown();
+    updateMetrics();
+    renderFeed();
+  </script>
+</body>
+</html>

@@ -2,6 +2,8 @@
 
 A compact Formula 1 news page. Serve this folder with a static web server and open `index.html`. The page loads `data/news.json` when it contains a refreshed edition; otherwise it shows the bundled sample stories.
 
+The layout is a bright, newspaper-style single edition: today's headlines only, no archive or reading history. Each headline expands in place to show a short summary, key points and a link to the source. The page is plain HTML/CSS with no external dependencies.
+
 ## Set up the daily refresh later
 
 The scheduled workflow is already in `.github/workflows/update-news.yml`. When you are ready to enable it:

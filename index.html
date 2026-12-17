@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Paddock Wire — Daily F1 Briefing</title>
-  <meta name="description" content="Today's Formula 1 headlines in a short daily briefing." />
+  <title>Myndsurf News — Daily Business, Tech &amp; Sport Briefing</title>
+  <meta name="description" content="Myndsurf News: today's business, tech and motorsport headlines in a short daily briefing." />
   <style>
     :root {
       --paper: #FBF7EF;
@@ -86,15 +86,15 @@
     <header class="masthead">
       <div class="dateline">
         <span id="edition-date">Thursday, December 17, 2026</span>
-        <span>Daily F1 Briefing</span>
+        <span>Business · Tech · Sport</span>
       </div>
-      <h1>Paddock Wire</h1>
+      <h1>Myndsurf News</h1>
     </header>
 
     <main id="feed" aria-label="Today's headlines"></main>
 
     <footer>
-      Paddock Wire · <span id="source-note">Sample edition</span>
+      Myndsurf News · <span id="source-note">Sample edition</span>
     </footer>
   </div>
 
@@ -102,7 +102,7 @@
     // Bundled sample edition, shown when data/news.json is unavailable.
     const STORIES = [
       {
-        category: "Team Moves",
+        category: "Motorsport",
         timeAgo: "15h ago",
         title: "Ferrari Reveals 2027 Challenger Launch Date & Name Amid Leadership Search",
         summary: "Following Fred Vasseur's resignation, Ferrari has officially revealed the launch date and name of its 2027 Formula 1 challenger while CEO Benedetto Vigna oversees the team in the interim.",
@@ -113,17 +113,7 @@
         ]
       },
       {
-        category: "Team Moves",
-        timeAgo: "15h ago",
-        title: "Ferrari Outlines Key Qualities Required for Next Team Principal",
-        summary: "Maranello has laid out the profile it wants in Vasseur's successor, aiming to appoint a new Team Principal by the end of January.",
-        bullets: [
-          "Appointment targeted before the end of January, ahead of pre-season testing.",
-          "Speculation links Christian Horner, Andrea Stella and Antonello Coletta."
-        ]
-      },
-      {
-        category: "Team Moves",
+        category: "Motorsport",
         timeAgo: "1d ago",
         title: "McLaren Confirms Gianpiero Lambiase as Chief Racing Officer",
         summary: "Longtime Max Verstappen race engineer Gianpiero Lambiase leaves Red Bull after 11 years to join McLaren as Chief Racing Officer.",
@@ -133,59 +123,31 @@
         ]
       },
       {
-        category: "Team Moves",
-        timeAgo: "1d ago",
-        title: "Red Bull Restructuring Takes Effect January 2027 After Lambiase Exit",
-        summary: "Red Bull Racing confirms a dual leadership approach pairing internal race-engineering continuity with external strategic appointments.",
-        bullets: []
-      },
-      {
-        category: "Driver News",
+        category: "Motorsport",
         timeAgo: "16h ago",
         title: "Why Kimi Antonelli Felt His First Win Unlocked a Championship Level",
         summary: "The 2026 World Champion, F1's youngest ever, reflects on the breakthrough victory that propelled him and Mercedes to a historic double.",
         bullets: []
       },
       {
-        category: "Driver News",
-        timeAgo: "22h ago",
-        title: "Leclerc & Hamilton Pay Tribute to Departing Ferrari Boss Fred Vasseur",
-        summary: "Both Ferrari drivers thank Vasseur after four seasons in charge, while Maranello works to resolve the pair's 2026 on-track clashes.",
-        bullets: []
-      },
-      {
-        category: "2027 Prep",
+        category: "Motorsport",
         timeAgo: "1d ago",
         title: "Honda President Targets Major Aston Martin Comeback for 2027",
         summary: "After a difficult debut season, Honda says it is \"vigorously preparing\" reliability and performance upgrades for a 2027 turnaround.",
         bullets: []
       },
       {
-        category: "Technical & FIA",
-        timeAgo: "1d ago",
-        title: "FIA Court of Appeal Dismisses Tsunoda-Bortoleto Penalty Appeal",
-        summary: "The appeal was ruled admissible but dismissed on the merits, preserving Yuki Tsunoda's 10th place over Gabriel Bortoleto.",
-        bullets: []
-      },
-      {
-        category: "2027 Prep",
+        category: "Motorsport",
         timeAgo: "2d ago",
         title: "Williams Announces 2027 Season Launch & Livery Reveal Date",
         summary: "Williams is among the first teams to lock in its pre-season calendar as winter development ramps up across the grid.",
-        bullets: []
-      },
-      {
-        category: "Off-Track",
-        timeAgo: "1d ago",
-        title: "LEGO Continues Partnership With Kosterman for 2027 F1 Academy Season",
-        summary: "LEGO extends its F1 Academy backing into 2027, alongside Stefano Domenicali's year-end letter thanking fans for a record 2026.",
         bullets: []
       }
     ];
 
     const feed = document.getElementById("feed");
 
-    // Turn RSS dates into "5h ago" or "Dec 15"; leave already-friendly labels untouched.
+    // Turn feed dates into "5h ago" or "Dec 15"; leave already-friendly labels untouched.
     function when(value) {
       const d = new Date(value);
       if (!value || isNaN(d)) return value || "";
@@ -226,7 +188,7 @@
         document.getElementById("edition-date").textContent = new Date(data.updated_at)
           .toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
       }
-      document.getElementById("source-note").textContent = "Headlines via BBC Sport";
+      document.getElementById("source-note").textContent = "Updated daily";
       render();
     }).catch(() => {});
 

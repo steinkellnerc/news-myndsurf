@@ -2,7 +2,11 @@
 
 A compact daily news page covering business, tech, motorsport and sport. Serve this folder with a static web server and open `index.html`. The page loads `data/news.json` when it contains a refreshed edition; otherwise it shows the bundled sample stories.
 
-The layout is a bright, newspaper-style single edition: today's headlines only, no archive or reading history. Each headline expands in place to show a short summary and a link to the full story. The page is plain HTML/CSS with no external dependencies.
+The layout is a bright, newspaper-style single edition: today's headlines only, no archive or reading history. Each headline expands in place to show a short summary and a link to the full story. The page is plain HTML/CSS; its only external script is the Cloudflare Web Analytics beacon (see below).
+
+## Analytics
+
+Page views are measured with Cloudflare Web Analytics (cookieless). The beacon snippet sits just before `</body>` in `index.html`, and the site token in `data-cf-beacon` is a public site token, not a secret. To disable analytics, remove the snippet between the `Cloudflare Web Analytics` comments.
 
 ## Daily refresh
 

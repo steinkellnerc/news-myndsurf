@@ -1,5 +1,426 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-17T11:35:12.225522+00:00",
   "source": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
-  "stories": []
+  "stories": [
+    {
+      "id": 1,
+      "rank": "01",
+      "isLead": true,
+      "isBreaking": false,
+      "category": "Driver News",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Tue, 15 Dec 2026 17:35:05 GMT",
+      "readTime": "2 min read",
+      "title": "Verstappen race engineer Lambiase to join McLaren in July",
+      "summary": "McLaren reach a deal with Red Bull for Max Verstappen&#x27;s former race engineer Gianpiero Lambiase to join as their chief racing officer on 1 July next year.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "McLaren reach a deal with Red Bull for Max Verstappen&#x27;s former race engineer Gianpiero Lambiase to join as their chief racing officer on 1 July next year."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 2,
+      "rank": "02",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Team Moves",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Mon, 14 Dec 2026 10:08:56 GMT",
+      "readTime": "2 min read",
+      "title": "Vasseur resigns as Ferrari team boss after difficult season",
+      "summary": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "Frederic Vasseur resigns as Ferrari team principal with immediate effect."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 3,
+      "rank": "03",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Team Moves",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Sun, 13 Dec 2026 21:14:00 GMT",
+      "readTime": "2 min read",
+      "title": "Aston Martin ditch sponsor that supplies Israeli army",
+      "summary": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 4,
+      "rank": "04",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Driver News",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Sat, 12 Dec 2026 11:27:56 GMT",
+      "readTime": "2 min read",
+      "title": "FIA rejects McLaren bid to overturn Norris penalty",
+      "summary": "F1&#x27;s governing body rejects McLaren&#x27;s attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors&#x27; championship.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "F1&#x27;s governing body rejects McLaren&#x27;s attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors&#x27; championship."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 5,
+      "rank": "05",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Team Moves",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Fri, 11 Dec 2026 15:31:48 GMT",
+      "readTime": "2 min read",
+      "title": "FIA orders Russia to close offices in occupied Ukraine",
+      "summary": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 6,
+      "rank": "06",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Team Moves",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Thu, 10 Dec 2026 17:02:49 GMT",
+      "readTime": "2 min read",
+      "title": "Wheatley to become Aston Martin team principal",
+      "summary": "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 7,
+      "rank": "07",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Driver News",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Thu, 10 Dec 2026 06:56:12 GMT",
+      "readTime": "2 min read",
+      "title": "Verstappen&#x27;s title? Antonelli to prove greatness? What 2026 tells us about 2027",
+      "summary": "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 8,
+      "rank": "08",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Team Moves",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Mon, 07 Dec 2026 11:13:41 GMT",
+      "readTime": "2 min read",
+      "title": "Ferrari need &#x27;reset&#x27; following &#x27;anonymous&#x27; end to season",
+      "summary": "Chequered Flag&#x27;s Rosanna Tennant, Harry Benjamin and Alice Powell feel following an &quot;anonymous&quot; second half of the F1 season that Ferrari need a &quot;reset&quot; if they are to achieve greater things in 2027.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "Chequered Flag&#x27;s Rosanna Tennant, Harry Benjamin and Alice Powell feel following an &quot;anonymous&quot; second half of the F1 season that Ferrari need a &quot;reset&quot; if they are to achieve greater things in 2027."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 9,
+      "rank": "09",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Team Moves",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Fri, 13 Nov 2026 07:28:46 GMT",
+      "readTime": "2 min read",
+      "title": "The man behind Monaco&#x27;s missing diamond",
+      "summary": "Jaguar Racing&#x27;s former Director of Communications sat down with BBC Sport to tell the incredible story of one of Formula 1&#x27;s biggest mysteries.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "Jaguar Racing&#x27;s former Director of Communications sat down with BBC Sport to tell the incredible story of one of Formula 1&#x27;s biggest mysteries."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 10,
+      "rank": "10",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Team Moves",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Sun, 22 Nov 2026 18:02:42 GMT",
+      "readTime": "2 min read",
+      "title": "&#x27;No-one believes they have cleared the air&#x27; - Ferrari duo collide again",
+      "summary": "BBC Sport&#x27;s Chequered Flag podcast guests do not believe Ferrari drivers Lewis Hamilton and Charles Leclerc have &quot;cleared the air&quot; after another collision.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "BBC Sport&#x27;s Chequered Flag podcast guests do not believe Ferrari drivers Lewis Hamilton and Charles Leclerc have &quot;cleared the air&quot; after another collision."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/videos/c9772n2kg5d1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 11,
+      "rank": "11",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Team Moves",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Wed, 18 Nov 2026 15:22:26 GMT",
+      "readTime": "2 min read",
+      "title": "How does a Formula 1 helmet get made?",
+      "summary": "How is a Formula 1 helmet produced? F1 broadcaster and podcast host Inga Stracke is shown the highly developed process on a tour around the Schuberth factory in Schio, northern Italy.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "How is a Formula 1 helmet produced? F1 broadcaster and podcast host Inga Stracke is shown the highly developed process on a tour around the Schuberth factory in Schio, northern Italy."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/videos/ckreg8vpvd8yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 12,
+      "rank": "12",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Driver News",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Sun, 22 Nov 2026 18:05:40 GMT",
+      "readTime": "2 min read",
+      "title": "&#x27;Russell is living rent free in Verstappen&#x27;s head!&#x27;",
+      "summary": "BBC Sport&#x27;s Harry Benjamin, Rebecca Clancy and Abbi Pulling discuss the clash between George Russell and Max Verstappen as their rivalry heats up both on and off the track.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "BBC Sport&#x27;s Harry Benjamin, Rebecca Clancy and Abbi Pulling discuss the clash between George Russell and Max Verstappen as their rivalry heats up both on and off the track."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/videos/cr2klvl8zz8jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 13,
+      "rank": "13",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Driver News",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Sun, 06 Dec 2026 16:58:02 GMT",
+      "readTime": "2 min read",
+      "title": "Antonelli hugely impressive but who has been a revelation? - 2026 driver ratings",
+      "summary": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the 2026 season.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the 2026 season."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 14,
+      "rank": "14",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Driver News",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Sun, 01 Nov 2026 22:25:01 GMT",
+      "readTime": "2 min read",
+      "title": "Antonelli - the boy &#x27;born in a garage&#x27; who became world champion",
+      "summary": "Kimi Antonelli was a natural driver at the age of three, according to his dad. Here&#x27;s how he developed to become the F1 champion at the age of 20.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "Kimi Antonelli was a natural driver at the age of three, according to his dad. Here&#x27;s how he developed to become the F1 champion at the age of 20."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c0rdvxdwwwwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 15,
+      "rank": "15",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Driver News",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Mon, 02 Nov 2026 01:47:30 GMT",
+      "readTime": "2 min read",
+      "title": "How Antonelli &#x27;blew everyone away&#x27; to make F1 history",
+      "summary": "Kimi Antonelli seems destined for Formula 1 greatness after winning his first world title, writes Andrew Benson.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "Kimi Antonelli seems destined for Formula 1 greatness after winning his first world title, writes Andrew Benson."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6m2dj7ze9v2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 16,
+      "rank": "16",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Driver News",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Sun, 01 Nov 2026 22:28:28 GMT",
+      "readTime": "2 min read",
+      "title": "Antonelli heads list of F1&#x27;s youngest champions",
+      "summary": "As Kimi Antonelli becomes F1&#x27;s youngest world champion, we look at how his achievement compares with some of the drivers who previously held the record.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "As Kimi Antonelli becomes F1&#x27;s youngest world champion, we look at how his achievement compares with some of the drivers who previously held the record."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cjy56wkdk3nko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 17,
+      "rank": "17",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Driver News",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Sun, 01 Nov 2026 22:25:21 GMT",
+      "readTime": "2 min read",
+      "title": "How much do you know about F1 champion Antonelli?",
+      "summary": "Kimi Antonelli has been crowned Formula 1 world champion - how well do you know the Mercedes driver?",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "Kimi Antonelli has been crowned Formula 1 world champion - how well do you know the Mercedes driver?"
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c98rzkv5y115o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 18,
+      "rank": "18",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Team Moves",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Mon, 02 Nov 2026 06:00:00 GMT",
+      "readTime": "2 min read",
+      "title": "The Chequered Flag Podcast",
+      "summary": "Expert analysis of every twist and turn of the F1 season.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "Expert analysis of every twist and turn of the F1 season."
+      ],
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0032vkv?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 19,
+      "rank": "19",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Team Moves",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Thu, 12 Nov 2026 11:03:00 GMT",
+      "readTime": "2 min read",
+      "title": "F1: Chequered Flag",
+      "summary": "We look back on Kimi Antonelli’s incredible rise to become F1’s youngest ever champion.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "We look back on Kimi Antonelli’s incredible rise to become F1’s youngest ever champion."
+      ],
+      "url": "https://www.bbc.co.uk/sounds/play/p0pmlb1r?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 20,
+      "rank": "20",
+      "isLead": false,
+      "isBreaking": false,
+      "category": "Team Moves",
+      "teamAccent": "#E10600",
+      "teamLabel": "Formula 1",
+      "timeAgo": "Thu, 10 Dec 2026 15:45:56 GMT",
+      "readTime": "2 min read",
+      "title": "McLaren to use new footage in £7.7m appeal",
+      "summary": "BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris&#x27; five-second deduction.",
+      "chips": [
+        "F1",
+        "BBC Sport"
+      ],
+      "bullets": [
+        "BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris&#x27; five-second deduction."
+      ],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
 }

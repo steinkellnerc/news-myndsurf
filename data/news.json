@@ -1,426 +1,357 @@
 {
-  "updated_at": "2026-12-17T11:35:12.225522+00:00",
-  "source": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
+  "updated_at": "2026-12-18T11:15:00.211416+00:00",
   "stories": [
     {
       "id": 1,
       "rank": "01",
       "isLead": true,
-      "isBreaking": false,
-      "category": "Driver News",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Tue, 15 Dec 2026 17:35:05 GMT",
-      "readTime": "2 min read",
-      "title": "Verstappen race engineer Lambiase to join McLaren in July",
-      "summary": "McLaren reach a deal with Red Bull for Max Verstappen&#x27;s former race engineer Gianpiero Lambiase to join as their chief racing officer on 1 July next year.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "McLaren reach a deal with Red Bull for Max Verstappen&#x27;s former race engineer Gianpiero Lambiase to join as their chief racing officer on 1 July next year."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo?at_medium=RSS&at_campaign=rss"
+      "category": "Sport",
+      "timeAgo": "2026-12-18T11:05:41+00:00",
+      "title": "South Africa v England: first men’s cricket Test, day two – live",
+      "summary": "Updates from day two, 8am GMT start in Johannesburg Sign up for The Spin | Share your thoughts with Tanya 88th over: England 349-9 (Robinson 29, Baker 1) A morning rendition of Jerusalem for your cornflakes. Nortje sniffs into his moustache, not impressed with having to do…",
+      "bullets": [],
+      "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates"
     },
     {
       "id": 2,
       "rank": "02",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Team Moves",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Mon, 14 Dec 2026 10:08:56 GMT",
-      "readTime": "2 min read",
-      "title": "Vasseur resigns as Ferrari team boss after difficult season",
-      "summary": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "Frederic Vasseur resigns as Ferrari team principal with immediate effect."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss"
+      "category": "Motorsport",
+      "timeAgo": "2026-12-18T11:04:43+00:00",
+      "title": "How once-erratic Pedro Acosta became one of the most reliable riders on the grid",
+      "summary": "When Pedro Acosta burst onto the MotoGP scene as a fresh-faced teenager, he was seen as a raw talent with plenty of untapped potential. No one was surprised by how quickly the Spaniard adapted to 1000cc machinery or how he wasn’t afraid to go toe to toe with champions like Marc…",
+      "bullets": [],
+      "url": "https://www.motorsport.com/motogp/news/how-once-erratic-pedro-acosta-became-one-of-the-most-reliable-riders-on-the-grid/10883617/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
     },
     {
       "id": 3,
       "rank": "03",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Team Moves",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Sun, 13 Dec 2026 21:14:00 GMT",
-      "readTime": "2 min read",
-      "title": "Aston Martin ditch sponsor that supplies Israeli army",
-      "summary": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss"
+      "category": "Sport",
+      "timeAgo": "2026-12-18T10:57:46+00:00",
+      "title": "Maresca says players will still want to join City; men charged over Udogie incident; WCL draw: football – live",
+      "summary": "⚽ News and previews heading into the weekend’s action ⚽ Premier League: 10 things to look out for | Mail John The Manchester City head coach, Enzo Maresca , has been speaking about the January transfer window. In City’s case, that may be contingent on a few other factors … “More…",
+      "bullets": [],
+      "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live"
     },
     {
       "id": 4,
       "rank": "04",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Driver News",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Sat, 12 Dec 2026 11:27:56 GMT",
-      "readTime": "2 min read",
-      "title": "FIA rejects McLaren bid to overturn Norris penalty",
-      "summary": "F1&#x27;s governing body rejects McLaren&#x27;s attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors&#x27; championship.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "F1&#x27;s governing body rejects McLaren&#x27;s attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors&#x27; championship."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss"
+      "category": "Sport",
+      "timeAgo": "2026-12-18T10:53:31+00:00",
+      "title": "Rapper&#x27;s locker room visit regrettable - Sharks",
+      "summary": "The San Jose Sharks say it is &quot;regrettable&quot; that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game.",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 5,
       "rank": "05",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Team Moves",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Fri, 11 Dec 2026 15:31:48 GMT",
-      "readTime": "2 min read",
-      "title": "FIA orders Russia to close offices in occupied Ukraine",
-      "summary": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss"
+      "category": "Business",
+      "timeAgo": "2026-12-18T10:41:26+00:00",
+      "title": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says – business live",
+      "summary": "CMA accuses contractors and building surveyors of manipulating more than 1,100 tenders for construction work Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free UK fixed-rate mortgage costs have dipped a little today, after the Bank of…",
+      "bullets": [],
+      "url": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates"
     },
     {
       "id": 6,
       "rank": "06",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Team Moves",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Thu, 10 Dec 2026 17:02:49 GMT",
-      "readTime": "2 min read",
-      "title": "Wheatley to become Aston Martin team principal",
-      "summary": "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss"
+      "category": "Business",
+      "timeAgo": "2026-12-18T10:28:56+00:00",
+      "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 7,
       "rank": "07",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Driver News",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Thu, 10 Dec 2026 06:56:12 GMT",
-      "readTime": "2 min read",
-      "title": "Verstappen&#x27;s title? Antonelli to prove greatness? What 2026 tells us about 2027",
-      "summary": "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss"
+      "category": "Business",
+      "timeAgo": "2026-12-18T10:25:41+00:00",
+      "title": "UK car production slumps to lowest November level since 1952",
+      "summary": "Output fell to 52,176 vehicles and was partly due to parts shortage forcing temporary shutdown of Mini factory Business live – latest updates British car manufacturing has slumped to its lowest level for November since 1952, dented by the temporary closure of BMW’s Mini factory…",
+      "bullets": [],
+      "url": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952"
     },
     {
       "id": 8,
       "rank": "08",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Team Moves",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Mon, 07 Dec 2026 11:13:41 GMT",
-      "readTime": "2 min read",
-      "title": "Ferrari need &#x27;reset&#x27; following &#x27;anonymous&#x27; end to season",
-      "summary": "Chequered Flag&#x27;s Rosanna Tennant, Harry Benjamin and Alice Powell feel following an &quot;anonymous&quot; second half of the F1 season that Ferrari need a &quot;reset&quot; if they are to achieve greater things in 2027.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "Chequered Flag&#x27;s Rosanna Tennant, Harry Benjamin and Alice Powell feel following an &quot;anonymous&quot; second half of the F1 season that Ferrari need a &quot;reset&quot; if they are to achieve greater things in 2027."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss"
+      "category": "Motorsport",
+      "timeAgo": "2026-12-18T10:23:24+00:00",
+      "title": "Ferrari fire head of track engineering Togninalli",
+      "summary": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 9,
       "rank": "09",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Team Moves",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Fri, 13 Nov 2026 07:28:46 GMT",
-      "readTime": "2 min read",
-      "title": "The man behind Monaco&#x27;s missing diamond",
-      "summary": "Jaguar Racing&#x27;s former Director of Communications sat down with BBC Sport to tell the incredible story of one of Formula 1&#x27;s biggest mysteries.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "Jaguar Racing&#x27;s former Director of Communications sat down with BBC Sport to tell the incredible story of one of Formula 1&#x27;s biggest mysteries."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o?at_medium=RSS&at_campaign=rss"
+      "category": "Sport",
+      "timeAgo": "2026-12-18T10:22:59+00:00",
+      "title": "&#x27;We wanted to win for Demi&#x27; – Tenerife dedicate win to De Miguel",
+      "summary": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 10,
       "rank": "10",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Team Moves",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Sun, 22 Nov 2026 18:02:42 GMT",
-      "readTime": "2 min read",
-      "title": "&#x27;No-one believes they have cleared the air&#x27; - Ferrari duo collide again",
-      "summary": "BBC Sport&#x27;s Chequered Flag podcast guests do not believe Ferrari drivers Lewis Hamilton and Charles Leclerc have &quot;cleared the air&quot; after another collision.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "BBC Sport&#x27;s Chequered Flag podcast guests do not believe Ferrari drivers Lewis Hamilton and Charles Leclerc have &quot;cleared the air&quot; after another collision."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/videos/c9772n2kg5d1o?at_medium=RSS&at_campaign=rss"
+      "category": "Motorsport",
+      "timeAgo": "2026-12-18T10:12:07+00:00",
+      "title": "Gianpiero Lambiase names the one F1 radio call he regrets with Max Verstappen",
+      "summary": "Over more than a decade on Red Bull’s pitwall, Gianpiero Lambiase and Max Verstappen built Formula 1’s sharpest, most unfiltered radio shorthand. Yet as the pair sat down for one last episode of Red Bull’s Talking Bull podcast - released 15 December, the same day Red Bull and…",
+      "bullets": [],
+      "url": "https://www.motorsport.com/f1/news/lambiase-names-the-one-radio-call-he-regrets-with-verstappen/10883585/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
     },
     {
       "id": 11,
       "rank": "11",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Team Moves",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Wed, 18 Nov 2026 15:22:26 GMT",
-      "readTime": "2 min read",
-      "title": "How does a Formula 1 helmet get made?",
-      "summary": "How is a Formula 1 helmet produced? F1 broadcaster and podcast host Inga Stracke is shown the highly developed process on a tour around the Schuberth factory in Schio, northern Italy.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "How is a Formula 1 helmet produced? F1 broadcaster and podcast host Inga Stracke is shown the highly developed process on a tour around the Schuberth factory in Schio, northern Italy."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/videos/ckreg8vpvd8yo?at_medium=RSS&at_campaign=rss"
+      "category": "Sport",
+      "timeAgo": "2026-12-18T10:00:04+00:00",
+      "title": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
+      "summary": "Buffalo and Chicago are among the seven teams who can secure their postseason berths if results go their way Several contenders can clinch their place in the playoffs this week. Buffalo, Jacksonville and Denver can secure their place in the AFC; Carolina, Chicago, Detroit and…",
+      "bullets": [],
+      "url": "https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins"
     },
     {
       "id": 12,
       "rank": "12",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Driver News",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Sun, 22 Nov 2026 18:05:40 GMT",
-      "readTime": "2 min read",
-      "title": "&#x27;Russell is living rent free in Verstappen&#x27;s head!&#x27;",
-      "summary": "BBC Sport&#x27;s Harry Benjamin, Rebecca Clancy and Abbi Pulling discuss the clash between George Russell and Max Verstappen as their rivalry heats up both on and off the track.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "BBC Sport&#x27;s Harry Benjamin, Rebecca Clancy and Abbi Pulling discuss the clash between George Russell and Max Verstappen as their rivalry heats up both on and off the track."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/videos/cr2klvl8zz8jo?at_medium=RSS&at_campaign=rss"
+      "category": "Business",
+      "timeAgo": "2026-12-18T09:41:21+00:00",
+      "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+      "summary": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out Business live – latest updates Retail sales unexpectedly rose again last month as a rush to get hold of Grand Theft Auto VI replaced a spike in food sales from…",
+      "bullets": [],
+      "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi"
     },
     {
       "id": 13,
       "rank": "13",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Driver News",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Sun, 06 Dec 2026 16:58:02 GMT",
-      "readTime": "2 min read",
-      "title": "Antonelli hugely impressive but who has been a revelation? - 2026 driver ratings",
-      "summary": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the 2026 season.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the 2026 season."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss"
+      "category": "Motorsport",
+      "timeAgo": "2026-12-18T09:20:57+00:00",
+      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
+      "summary": "Ferrari&#x27;s long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure of Ferrari for decades, first joining the Scuderia straight…",
+      "bullets": [],
+      "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "id": 14,
       "rank": "14",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Driver News",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Sun, 01 Nov 2026 22:25:01 GMT",
-      "readTime": "2 min read",
-      "title": "Antonelli - the boy &#x27;born in a garage&#x27; who became world champion",
-      "summary": "Kimi Antonelli was a natural driver at the age of three, according to his dad. Here&#x27;s how he developed to become the F1 champion at the age of 20.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "Kimi Antonelli was a natural driver at the age of three, according to his dad. Here&#x27;s how he developed to become the F1 champion at the age of 20."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c0rdvxdwwwwo?at_medium=RSS&at_campaign=rss"
+      "category": "Motorsport",
+      "timeAgo": "2026-12-18T09:16:42+00:00",
+      "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
+      "summary": "Ferrari&#x27;s long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure of Ferrari for decades, first joining the Scuderia straight…",
+      "bullets": [],
+      "url": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
     },
     {
       "id": 15,
       "rank": "15",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Driver News",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Mon, 02 Nov 2026 01:47:30 GMT",
-      "readTime": "2 min read",
-      "title": "How Antonelli &#x27;blew everyone away&#x27; to make F1 history",
-      "summary": "Kimi Antonelli seems destined for Formula 1 greatness after winning his first world title, writes Andrew Benson.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "Kimi Antonelli seems destined for Formula 1 greatness after winning his first world title, writes Andrew Benson."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6m2dj7ze9v2o?at_medium=RSS&at_campaign=rss"
+      "category": "Sport",
+      "timeAgo": "2026-12-18T09:15:33+00:00",
+      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "summary": "Ronald Araujo&#x27;s parents would wrap cloth bandages around his ankles to stop him being kicked, now he&#x27;s becoming a favourite at Liverpool.",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 16,
       "rank": "16",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Driver News",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Sun, 01 Nov 2026 22:28:28 GMT",
-      "readTime": "2 min read",
-      "title": "Antonelli heads list of F1&#x27;s youngest champions",
-      "summary": "As Kimi Antonelli becomes F1&#x27;s youngest world champion, we look at how his achievement compares with some of the drivers who previously held the record.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "As Kimi Antonelli becomes F1&#x27;s youngest world champion, we look at how his achievement compares with some of the drivers who previously held the record."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cjy56wkdk3nko?at_medium=RSS&at_campaign=rss"
+      "category": "Tech",
+      "timeAgo": "2026-12-18T09:00:02+00:00",
+      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+      "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to…",
+      "bullets": [],
+      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification"
     },
     {
       "id": 17,
       "rank": "17",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Driver News",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Sun, 01 Nov 2026 22:25:21 GMT",
-      "readTime": "2 min read",
-      "title": "How much do you know about F1 champion Antonelli?",
-      "summary": "Kimi Antonelli has been crowned Formula 1 world champion - how well do you know the Mercedes driver?",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "Kimi Antonelli has been crowned Formula 1 world champion - how well do you know the Mercedes driver?"
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c98rzkv5y115o?at_medium=RSS&at_campaign=rss"
+      "category": "Sport",
+      "timeAgo": "2026-12-18T08:31:48+00:00",
+      "title": "Travis Head in rare air in Adelaide but little separates Australia and New Zealand",
+      "summary": "Hometown hero clubs half-century on day two of second Test Smith takes screamer at second slip before scratchy 23 not out Travis Head continued his ascent towards rare air but Australia still have a proverbial mountain to climb for parity with New Zealand in the second Test…",
+      "bullets": [],
+      "url": "https://www.theguardian.com/sport/2026/dec/18/australia-new-zealand-travis-head-second-test-day-two-report"
     },
     {
       "id": 18,
       "rank": "18",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Team Moves",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Mon, 02 Nov 2026 06:00:00 GMT",
-      "readTime": "2 min read",
-      "title": "The Chequered Flag Podcast",
-      "summary": "Expert analysis of every twist and turn of the F1 season.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "Expert analysis of every twist and turn of the F1 season."
-      ],
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0032vkv?at_medium=RSS&at_campaign=rss"
+      "category": "Business",
+      "timeAgo": "2026-12-18T08:22:11+00:00",
+      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+      "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal…",
+      "bullets": [],
+      "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week"
     },
     {
       "id": 19,
       "rank": "19",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Team Moves",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Thu, 12 Nov 2026 11:03:00 GMT",
-      "readTime": "2 min read",
-      "title": "F1: Chequered Flag",
-      "summary": "We look back on Kimi Antonelli’s incredible rise to become F1’s youngest ever champion.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "We look back on Kimi Antonelli’s incredible rise to become F1’s youngest ever champion."
-      ],
-      "url": "https://www.bbc.co.uk/sounds/play/p0pmlb1r?at_medium=RSS&at_campaign=rss"
+      "category": "Sport",
+      "timeAgo": "2026-12-18T08:13:49+00:00",
+      "title": "&#x27;Bring on relegation&#x27; - why some Man Utd fans want the drop",
+      "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 20,
       "rank": "20",
       "isLead": false,
-      "isBreaking": false,
-      "category": "Team Moves",
-      "teamAccent": "#E10600",
-      "teamLabel": "Formula 1",
-      "timeAgo": "Thu, 10 Dec 2026 15:45:56 GMT",
-      "readTime": "2 min read",
-      "title": "McLaren to use new footage in £7.7m appeal",
-      "summary": "BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris&#x27; five-second deduction.",
-      "chips": [
-        "F1",
-        "BBC Sport"
-      ],
-      "bullets": [
-        "BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris&#x27; five-second deduction."
-      ],
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss"
+      "category": "Business",
+      "timeAgo": "2026-12-18T08:12:12+00:00",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 21,
+      "rank": "21",
+      "isLead": false,
+      "category": "Business",
+      "timeAgo": "2026-12-18T07:48:21+00:00",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence &quot;central to Holmes&#x27; defence&quot; was &quot;suppressed&quot; by prosecutors.",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 22,
+      "rank": "22",
+      "isLead": false,
+      "category": "Tech",
+      "timeAgo": "2026-12-18T07:06:04+00:00",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 23,
+      "rank": "23",
+      "isLead": false,
+      "category": "Business",
+      "timeAgo": "2026-12-18T06:00:02+00:00",
+      "title": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+      "summary": "Undercover investigation reveals gruelling 12-hour shifts at warehouses in Midlands run by Shein and TikTok supplier Super Smart Service ‘It will be a tough day’: long shifts and low pay in the UK’s Chinese warehouses Tell us: have you seen pay irregularities in the UK agency…",
+      "bullets": [],
+      "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work"
+    },
+    {
+      "id": 24,
+      "rank": "24",
+      "isLead": false,
+      "category": "Motorsport",
+      "timeAgo": "2026-12-18T04:25:32+00:00",
+      "title": "Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT",
+      "summary": "Former Formula 1 driver Jack Doohan will embark on a full-season programme with Toyota in Japan’s Super GT series. The Australian will drive a Toyota Supra for Team SARD in the flagship GT500 category, sharing the #39 entry with 2021 champion Yuhi Sekiguchi. Doohan recently took…",
+      "bullets": [],
+      "url": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
+    },
+    {
+      "id": 25,
+      "rank": "25",
+      "isLead": false,
+      "category": "Motorsport",
+      "timeAgo": "2026-12-18T03:36:55+00:00",
+      "title": "Super Formula set for largest grid since 1997 as Toyota reveals 2027 line-up",
+      "summary": "The Super Formula grid is set to feature a capacity 26 cars next season as Toyota has confirmed an expanded 15-car stable for the upcoming campaign. Following the news of Honda’s 11-car lineup on Tuesday, Toyota officialised its team and driver line-ups, including the arrival of…",
+      "bullets": [],
+      "url": "https://www.motorsport.com/super-formula/news/super-formula-set-for-largest-grid-since-1997-as-toyota-reveals-2027-line-up/10883576/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
+    },
+    {
+      "id": 26,
+      "rank": "26",
+      "isLead": false,
+      "category": "Tech",
+      "timeAgo": "2026-12-18T02:13:28+00:00",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 27,
+      "rank": "27",
+      "isLead": false,
+      "category": "Tech",
+      "timeAgo": "2026-12-18T01:32:25+00:00",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati&#x27;s Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "bullets": [],
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
+    {
+      "id": 28,
+      "rank": "28",
+      "isLead": false,
+      "category": "Tech",
+      "timeAgo": "2026-12-18T01:02:00+00:00",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead&#x27;s fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "bullets": [],
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+    },
+    {
+      "id": 29,
+      "rank": "29",
+      "isLead": false,
+      "category": "Tech",
+      "timeAgo": "2026-12-18T00:32:48+00:00",
+      "title": "We have never seen this many cyber-attacks. This is why they&#x27;re happening",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 30,
+      "rank": "30",
+      "isLead": false,
+      "category": "Tech",
+      "timeAgo": "2026-12-18T00:02:50+00:00",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 31,
+      "rank": "31",
+      "isLead": false,
+      "category": "Tech",
+      "timeAgo": "2026-12-17T23:22:33+00:00",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "The US commerce secretary said senators were citing &quot;fake news&quot; while one Republican told him: &quot;You&#x27;re hurting your country.&quot;",
+      "bullets": [],
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 32,
+      "rank": "32",
+      "isLead": false,
+      "category": "Motorsport",
+      "timeAgo": "2026-12-17T19:05:02+00:00",
+      "title": "This game controller has a clutch, a handbrake and an H-pattern shifter",
+      "summary": "A home-made game controller has gone viral. It integrates a steering wheel, four analogue triggers in place of pedals and a manual gearbox into where the action buttons would usually sit. Now, this gamepad has exploded in sim racing circles. The builder of the controller…",
+      "bullets": [],
+      "url": "https://www.motorsport.com/culture/news/this-home-built-handheld-controller-has-a-clutch-a-handbrake-and-an-h-pattern-shifter/10883550/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
     }
   ]
 }

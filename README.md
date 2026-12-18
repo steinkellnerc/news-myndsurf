@@ -8,6 +8,16 @@ The layout is a bright, newspaper-style single edition: today's headlines only, 
 
 Page views are measured with Cloudflare Web Analytics (cookieless). The beacon snippet sits just before `</body>` in `index.html`, and the site token in `data-cf-beacon` is a public site token, not a secret. To disable analytics, remove the snippet between the `Cloudflare Web Analytics` comments.
 
+## Discoverability
+
+The site is published at `https://news.myndsurf.com/` and should be served from the domain root so the following resolve:
+
+- `robots.txt` allows all crawlers and points to the sitemap.
+- `sitemap.xml` lists the page with a daily change frequency.
+- `index.html` has a canonical URL, Open Graph/Twitter preview tags, an inline favicon and schema.org `WebSite` data.
+
+After deploying, submit `https://news.myndsurf.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools (both free). If the domain changes, update the URLs in all three files.
+
 ## Daily refresh
 
 The scheduled workflow is in `.github/workflows/update-news.yml`. It runs `scripts/update_news.py` each day at 05:15 UTC and commits the refreshed `data/news.json`.

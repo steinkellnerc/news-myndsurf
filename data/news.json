@@ -1,357 +1,357 @@
 {
-  "updated_at": "2026-12-23T12:15:02.505178+00:00",
+  "updated_at": "2026-12-24T12:23:17.643500+00:00",
   "stories": [
     {
       "id": 1,
       "rank": "01",
       "isLead": true,
       "category": "Sport",
-      "timeAgo": "2026-12-23T12:01:37+00:00",
-      "title": "Carse reprimanded by regulator over Derby nightclub incident",
-      "summary": "Brydon Carse is reprimanded by the Cricket Regulator for breaching the England and Wales Cricket Board&#x27;s (ECB) professional conduct regulations following an incident outside a Derby nightclub in August, but has avoided any further sanctions.",
+      "timeAgo": "2026-12-24T12:05:55+00:00",
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical…",
       "bullets": [],
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer"
     },
     {
       "id": 2,
       "rank": "02",
       "isLead": false,
       "category": "Tech",
-      "timeAgo": "2026-12-23T12:00:55+00:00",
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+      "timeAgo": "2026-12-24T12:04:53+00:00",
+      "title": "Musk&#x27;s SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in &quot;extensive&quot; unauthorised drone activity.",
       "bullets": [],
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/"
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 3,
       "rank": "03",
       "isLead": false,
-      "category": "Tech",
-      "timeAgo": "2026-12-23T12:00:48+00:00",
-      "title": "Ars Technica&#x27;s top video games of 2026",
-      "summary": "Wait, were there games released this year that weren&#x27;t GTA VI ?",
+      "category": "Sport",
+      "timeAgo": "2026-12-24T12:00:35+00:00",
+      "title": "Norwich name Tomasson head coach in Clement&#x27;s absence",
+      "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
       "bullets": [],
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/"
+      "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 4,
       "rank": "04",
       "isLead": false,
-      "category": "Motorsport",
-      "timeAgo": "2026-12-23T12:00:02+00:00",
-      "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
-      "summary": "&quot;I would say it&#x27;s pretty clear. Look where Mercedes is and where Ferrari is.&quot; Guenther Steiner needed less than five seconds on The Red Flags Podcast to brand Lewis Hamilton’s switch to Maranello a mistake - even after the seven-time champion turned the tables on Charles Leclerc…",
+      "category": "Business",
+      "timeAgo": "2026-12-24T12:00:22+00:00",
+      "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
+      "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them…",
       "bullets": [],
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms"
     },
     {
       "id": 5,
       "rank": "05",
       "isLead": false,
-      "category": "Business",
-      "timeAgo": "2026-12-23T12:00:01+00:00",
-      "title": "A new class of drugs could reshape treatment for a common blood cancer. J&amp;J is leading the race",
-      "summary": "J&amp;J&#x27;s experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+      "category": "Tech",
+      "timeAgo": "2026-12-24T12:00:10+00:00",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "summary": "We&#x27;re still waiting on 14 of the 20 things we thought might happen in 2026.",
       "bullets": [],
-      "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html"
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
     },
     {
       "id": 6,
       "rank": "06",
       "isLead": false,
-      "category": "Sport",
-      "timeAgo": "2026-12-23T11:49:23+00:00",
-      "title": "&#x27;It could have been Wales&#x27; - Ireland&#x27;s Beirne on unlikely rise",
-      "summary": "Tadhg Beirne may now be one of the most influential forwards in Irish rugby, but his journey to the top has been far from straightforward.",
+      "category": "Business",
+      "timeAgo": "2026-12-24T11:59:46+00:00",
+      "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
       "bullets": [],
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yy50vz3gyo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 7,
       "rank": "07",
       "isLead": false,
-      "category": "Motorsport",
-      "timeAgo": "2026-12-23T11:42:12+00:00",
-      "title": "Official 2027 F1 entry list: What&#x27;s new?",
-      "summary": "Just ahead of the Christmas holidays, motorsport&#x27;s governing body, the FIA, has published the official entry list for the 2027 Formula 1 season. Although there are no driver changes compared to the 2026 season finale in Abu Dhabi – something that would mark only the second such…",
+      "category": "Sport",
+      "timeAgo": "2026-12-24T11:51:43+00:00",
+      "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+      "summary": "Club were not convinced Tuchel’s No 2 wanted the job Ipswich sacked Gary O’Neil on Sunday with team 19th Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the England men’s team, after talks stalled. The 40-year-old was expected to be…",
       "bullets": [],
-      "url": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
+      "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager"
     },
     {
       "id": 8,
       "rank": "08",
       "isLead": false,
       "category": "Business",
-      "timeAgo": "2026-12-23T11:32:53+00:00",
-      "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
-      "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100 share index up by 0.75%. The blue-chip Footsie is now up 82 points at 10,884, the highest since 10…",
+      "timeAgo": "2026-12-24T11:41:08+00:00",
+      "title": "Santa rally drives London stock market towards record high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
+      "summary": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading towards a sixth consecutive year of gains – something it has only managed once before, between 1984 and…",
       "bullets": [],
-      "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates"
+      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates"
     },
     {
       "id": 9,
       "rank": "09",
       "isLead": false,
       "category": "Sport",
-      "timeAgo": "2026-12-23T11:29:02+00:00",
-      "title": "King George VI Chase 2026: horse-by-horse guide to all the runners",
-      "summary": "Kitzbuhel starts as favourite for the big Boxing Day race at Kempton, but Lulamba and Banbridge lead the challengers Age: 10. Trainer: Joseph O’Brien. Jockey: Sean Bowen Continue reading...",
+      "timeAgo": "2026-12-24T11:18:37+00:00",
+      "title": "&#x27;In the dark ages&#x27; - or is rugby finally letting stars shine?",
+      "summary": "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
       "bullets": [],
-      "url": "https://www.theguardian.com/sport/2026/dec/23/king-george-vi-chase-2026-horse-racing-boxing-day-kitzbuhel-lulamba-banbridge"
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 10,
       "rank": "10",
       "isLead": false,
-      "category": "Business",
-      "timeAgo": "2026-12-23T11:00:31+00:00",
-      "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-      "summary": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population…",
+      "category": "Motorsport",
+      "timeAgo": "2026-12-24T11:00:02+00:00",
+      "title": "Charles Leclerc’s Maranello move gets a reality check from Guenther Steiner",
+      "summary": "Setting up camp beside Maranello’s factory gates will not automatically close Ferrari’s gap to the front, according to former Haas Formula 1 team principal Guenther Steiner. On The Red Flags Podcast, Steiner pushed back against the buzz around Charles Leclerc’s reported…",
       "bullets": [],
-      "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs"
+      "url": "https://www.motorsport.com/f1/news/charles-leclercs-maranello-move-gets-a-reality-check-from-steiner-max-doesnt-live-in-bloody-milton-/10884288/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
     },
     {
       "id": 11,
       "rank": "11",
       "isLead": false,
-      "category": "Motorsport",
-      "timeAgo": "2026-12-23T11:00:05+00:00",
-      "title": "Why Gianpiero Lambiase is &quot;really proud&quot; of 2025 despite losing the F1 title",
-      "summary": "Across four consecutive world championships and 75 grand prix victories with Max Verstappen, Gianpiero Lambiase had no shortage of silverware to pick from during his farewell appearance on Red Bull Racing’s Talking Bull podcast. Yet when asked how a decade together had shaped…",
+      "category": "Sport",
+      "timeAgo": "2026-12-24T10:37:56+00:00",
+      "title": "The 100 best footballers of 2026: put your questions to our football team",
+      "summary": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack will answer your questions on the men’s and women’s lists at noon on Thursday 24 December. Ask a question: log in or sign up here The top 100 male players for 2026 The top 100 female players…",
       "bullets": [],
-      "url": "https://www.motorsport.com/f1/news/lambiase-really-proud-of-2025-despite-losing-the-title/10883596/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
+      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team"
     },
     {
       "id": 12,
       "rank": "12",
       "isLead": false,
-      "category": "Business",
-      "timeAgo": "2026-12-23T10:39:00+00:00",
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "category": "Motorsport",
+      "timeAgo": "2026-12-24T10:29:01+00:00",
+      "title": "Marc Marquez wants to train like a MotoGP rider at start of 2027 despite retirement",
+      "summary": "Marc Marquez is already entering a completely new and unfamiliar chapter of his life. The 10-time world champion took everyone by surprise, including those closest to him, when he announced his premature retirement from MotoGP ahead of first practice at the Valencia Grand Prix…",
       "bullets": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.motorsport.com/motogp/news/why-marc-marquez-wants-to-train-like-a-motogp-rider-at-start-of-2027-despite-retirement/10884741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
     },
     {
       "id": 13,
       "rank": "13",
       "isLead": false,
-      "category": "Sport",
-      "timeAgo": "2026-12-23T10:29:12+00:00",
-      "title": "The Spin | The men’s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
-      "summary": "Our selection panel’s votes have been counted to reveal the best men’s Test side of 2026 It’s been another odd year in Test cricket, in which teams have been unpicking all the old certainties that have underpinned the game for the past few decades. But the Guardian’s Test XI of…",
+      "category": "Tech",
+      "timeAgo": "2026-12-24T10:00:15+00:00",
+      "title": "‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested",
+      "summary": "Whether you’re looking to cut energy bills or simply cosy up on the sofa, we put 36 warming blankets to the test • The best heated clothes airers Aside from hugging a fluffy hot-water bottle , sipping the Christmas whisky and ramping up the thermostat, an electric blanket or…",
       "bullets": [],
-      "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026"
+      "url": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws"
     },
     {
       "id": 14,
       "rank": "14",
       "isLead": false,
       "category": "Sport",
-      "timeAgo": "2026-12-23T10:14:32+00:00",
-      "title": "Palmer&#x27;s mansion burgled during Chelsea match",
-      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+      "timeAgo": "2026-12-24T10:00:07+00:00",
+      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+      "summary": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of…",
       "bullets": [],
-      "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics"
     },
     {
       "id": 15,
       "rank": "15",
       "isLead": false,
-      "category": "Motorsport",
-      "timeAgo": "2026-12-23T10:13:52+00:00",
-      "title": "MotoGP 2027 grid: All confirmed riders for start of 850cc era",
-      "summary": "The dawn of a new era in MotoGP next year, with the introduction of the championship&#x27;s new technical regulations for manufacturers committing to remain in the series through the end of 2031, will trigger the biggest shake-up to the premier-class grid in many years. Many of the…",
+      "category": "Sport",
+      "timeAgo": "2026-12-24T10:00:06+00:00",
+      "title": "How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty",
+      "summary": "Oklahoma City looked poised to dominate the NBA for years. Their spectacular run of bad luck is a sobering reminder of the physical cost of today’s game The scariest thing about the play in which the side of Ajay Mitchell’s knee caved in was its ordinariness. It was only…",
       "bullets": [],
-      "url": "https://www.motorsport.com/motogp/news/motogp-2027-grid-all-confirmed-rider-signings/10836955/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
+      "url": "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander"
     },
     {
       "id": 16,
       "rank": "16",
       "isLead": false,
-      "category": "Motorsport",
-      "timeAgo": "2026-12-23T10:12:21+00:00",
-      "title": "Jody Scheckter tells Ferrari to &quot;fire one of them&quot; after Lewis Hamilton-Charles Leclerc clashes",
-      "summary": "Nearly half a century after delivering Enzo Ferrari’s final drivers’ championship, Jody Scheckter still believes Scuderia harmony requires an iron hand. Asked on the Road To Success podcast how the company’s founder would handle Lewis Hamilton and Charles Leclerc’s 2026…",
+      "category": "Sport",
+      "timeAgo": "2026-12-24T10:00:03+00:00",
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six…",
       "bullets": [],
-      "url": "https://www.motorsport.com/f1/news/jody-scheckter-tells-ferrari-to-fire-one-of-them-and-says-it-wouldnt-be-lewis/10884487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
+      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta"
     },
     {
       "id": 17,
       "rank": "17",
       "isLead": false,
       "category": "Business",
-      "timeAgo": "2026-12-23T10:03:28+00:00",
-      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-      "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns…",
+      "timeAgo": "2026-12-24T10:00:02+00:00",
+      "title": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
+      "summary": "Jarrolds of Norwich works with local businesses to boost their profiles and offer unusual products and services The restaurants and coffee shops are buzzing, there’s a crowd in the basement perusing local food and drink gifts and teenagers in Santa hats are excitedly scanning…",
       "bullets": [],
-      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated"
+      "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving"
     },
     {
       "id": 18,
       "rank": "18",
       "isLead": false,
-      "category": "Sport",
-      "timeAgo": "2026-12-23T10:00:31+00:00",
-      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
-      "summary": "After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea legend’s summer…",
+      "category": "Motorsport",
+      "timeAgo": "2026-12-24T10:00:01+00:00",
+      "title": "Max Verstappen and Gianpiero Lambiase revisit Red Bull’s decisive 2021 Abu Dhabi finale",
+      "summary": "Five years on, few pitwall memories capture Formula 1’s razor-thin margins quite like Gianpiero Lambiase’s final-lap swing in Abu Dhabi. Speaking alongside Max Verstappen on Red Bull Racing’s farewell Talking Bull podcast, the outgoing race engineer pulled back the curtain on…",
       "bullets": [],
-      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league"
+      "url": "https://www.motorsport.com/f1/news/lambiase-had-given-up-all-hope-in-abu-dhabi-2021/10883603/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
     },
     {
       "id": 19,
       "rank": "19",
       "isLead": false,
       "category": "Business",
-      "timeAgo": "2026-12-23T10:00:30+00:00",
-      "title": "The impact of Elon Musk’s aid cuts is beginning to emerge. And the bodycount is rising | Justice Malala",
-      "summary": "The billionaire businessman was warned that his decimation of USAID would lead to unnecessary deaths. He must be held accountable Elon Musk can’t seem to stop obsessively scratching at the scab of his reckless decimation of the United States Agency for International Development…",
+      "timeAgo": "2026-12-24T09:26:38+00:00",
+      "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
+      "summary": "Exclusive: Reform UK leader claims on US podcast that he has been subject to previously unknown inquiries from tax officials Nigel Farage has complained that tax authorities are “all over” him in comments to a US podcast that have renewed speculation about a possible…",
       "bullets": [],
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/23/elon-musk-usaid-cuts-deaths-accountable"
+      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation"
     },
     {
       "id": 20,
       "rank": "20",
       "isLead": false,
-      "category": "Business",
-      "timeAgo": "2026-12-23T09:57:01+00:00",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "category": "Motorsport",
+      "timeAgo": "2026-12-24T08:39:51+00:00",
+      "title": "What Formula 1 teams are still allowed to do between Christmas and New Year",
+      "summary": "Even during Formula 1&#x27;s winter break between seasons, the teams&#x27; factories are usually a hive of activity, with teams working on their new cars and power unit manufacturers developing their engines. Over Christmas and New Year, however, the FIA imposes a mandatory shutdown…",
       "bullets": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
     },
     {
       "id": 21,
       "rank": "21",
       "isLead": false,
       "category": "Motorsport",
-      "timeAgo": "2026-12-23T09:28:49+00:00",
-      "title": "Why Laurent Mekies will never regret Red Bull&#x27;s 2025 push that led to 2026 compromise",
-      "summary": "One of the biggest stories of the 2026 season has been Red Bull&#x27;s extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from day one and produce a more powerful engine than the likes of Ferrari and Audi. But as impressive as that…",
+      "timeAgo": "2026-12-24T07:55:25+00:00",
+      "title": "Full 2027 Bathurst 12 Hour entry list",
+      "summary": "The 2027 Bathurst 12 Hour is shaping up to be a record-breaking edition, with 40 GT3 cars set to take the start of the Intercontinental GT Challenge season at Mount Panorama on 12-14 February. As expected, organisers have unveiled a star-studded entry list for the Australian…",
       "bullets": [],
-      "url": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
+      "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/full-2027-bathurst-12-hour-entry-list-10884708/10884708/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
     },
     {
       "id": 22,
       "rank": "22",
       "isLead": false,
-      "category": "Motorsport",
-      "timeAgo": "2026-12-23T09:26:38+00:00",
-      "title": "Why Mekies will never regret Red Bull&#x27;s 2025 push that led to 2026 compromise",
-      "summary": "One of the biggest stories of the 2026 season has been Red Bull&#x27;s extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from day one and produce a more powerful engine than the likes of Ferrari and Audi. But as impressive as that…",
+      "category": "Business",
+      "timeAgo": "2026-12-24T07:00:55+00:00",
+      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+      "summary": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of soaring prices triggered by Donald Trump’s war on Iran. Eight…",
       "bullets": [],
-      "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices"
     },
     {
       "id": 23,
       "rank": "23",
       "isLead": false,
-      "category": "Sport",
-      "timeAgo": "2026-12-23T09:00:31+00:00",
-      "title": "Baseball wants to be the NFL. It should be careful what it wishes for",
-      "summary": "The lockout is about more than a salary cap. Baseball’s owners envy the NFL’s riches, its weakened union and the free pass it gets from fans The 1994 baseball strike confirmed what Bud Selig had long believed: the owners were baseball’s biggest problem. Selig was the game’s…",
+      "category": "Business",
+      "timeAgo": "2026-12-24T07:00:54+00:00",
+      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+      "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university…",
       "bullets": [],
-      "url": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor"
+      "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives"
     },
     {
       "id": 24,
       "rank": "24",
       "isLead": false,
       "category": "Business",
-      "timeAgo": "2026-12-23T09:00:28+00:00",
-      "title": "‘A unique, safe place’: community mourns loss of rail ticket office in digital era",
-      "summary": "Locals say staff and cafe training young people with special needs helped make Gobowen ‘more than a station’ The sign strapped to the fence at Gobowen railway station tells passengers they can now simply tap in and out to travel. But the onset of e-ticketing and online booking…",
+      "timeAgo": "2026-12-24T06:00:54+00:00",
+      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+      "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard…",
       "bullets": [],
-      "url": "https://www.theguardian.com/uk-news/2026/dec/23/gobowen-railway-station-closure-community-hub-station"
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard"
     },
     {
       "id": 25,
       "rank": "25",
       "isLead": false,
-      "category": "Sport",
-      "timeAgo": "2026-12-23T08:45:50+00:00",
-      "title": "English players top Test rankings for first time in 67 years",
-      "summary": "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.",
+      "category": "Motorsport",
+      "timeAgo": "2026-12-23T23:53:00+00:00",
+      "title": "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa",
+      "summary": "Two-time Formula 1 champion Fernando Alonso could not resist a dig at Lando Norris’s lost world title in F1’s annual drivers’ Secret Santa. The video, filmed during the Abu Dhabi season finale weekend, featured the drivers swapping gifts and trying to guess who had bought them…",
       "bullets": [],
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
     },
     {
       "id": 26,
       "rank": "26",
       "isLead": false,
       "category": "Tech",
-      "timeAgo": "2026-12-23T07:00:25+00:00",
-      "title": "Christmas turkeys: the 11 worst films released in 2026",
-      "summary": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026 Summed up in a sentence Vanity-project documentary about the…",
+      "timeAgo": "2026-12-23T23:10:59+00:00",
+      "title": "In Memoriam: Clint Eastwood",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
       "bullets": [],
-      "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026"
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
     },
     {
       "id": 27,
       "rank": "27",
       "isLead": false,
       "category": "Tech",
-      "timeAgo": "2026-12-23T00:01:37+00:00",
-      "title": "Why TV prices are beating inflation",
-      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "timeAgo": "2026-12-23T22:19:38+00:00",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "&quot;Models are now smarter than people in some important ways,&quot; Altman wrote in a post on X.",
       "bullets": [],
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
     },
     {
       "id": 28,
       "rank": "28",
       "isLead": false,
       "category": "Tech",
-      "timeAgo": "2026-12-22T23:14:44+00:00",
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "timeAgo": "2026-12-23T21:00:50+00:00",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
       "bullets": [],
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
     },
     {
       "id": 29,
       "rank": "29",
       "isLead": false,
-      "category": "Tech",
-      "timeAgo": "2026-12-22T22:30:19+00:00",
-      "title": "SpaceX just seized the &quot;holy grail&quot; of rocketry on the mudflats of South Texas",
-      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It&#x27;s silver and black.",
+      "category": "Motorsport",
+      "timeAgo": "2026-12-23T21:00:02+00:00",
+      "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
+      "summary": "2025 Formula 1 champion Lando Norris was left stunned after McLaren team-mate Oscar Piastri revealed what an Australian Christmas lunch looks like. In a video posted by McLaren, the pair were asked to build their perfect Christmas dinner plates, using cut-out pictures of food…",
       "bullets": [],
-      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
+      "url": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
     },
     {
       "id": 30,
       "rank": "30",
       "isLead": false,
-      "category": "Tech",
-      "timeAgo": "2026-12-22T22:30:00+00:00",
-      "title": "Tech Life",
-      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+      "category": "Motorsport",
+      "timeAgo": "2026-12-23T20:00:03+00:00",
+      "title": "Eddie Irvine reveals how Michael Schumacher defied Ferrari&#x27;s &quot;shocker of a car&quot; in 1996",
+      "summary": "Former Formula 1 driver Eddie Irvine has named Ferrari’s 1996 car as the worst machine of his F1 career bar one, and says his former team-mate Michael Schumacher’s ability to win in it showed just how far ahead of his rivals he was. Irvine and Schumacher both joined Ferrari for…",
       "bullets": [],
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.motorsport.com/f1/news/eddie-irvine-reveals-how-michael-schumacher-defied-ferraris-shocker-of-a-car-in-1996/10884669/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
     },
     {
       "id": 31,
       "rank": "31",
       "isLead": false,
       "category": "Tech",
-      "timeAgo": "2026-12-22T21:13:30+00:00",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "timeAgo": "2026-12-23T19:27:01+00:00",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "summary": "The delivery marks the company&#x27;s first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
       "bullets": [],
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
     },
     {
       "id": 32,
       "rank": "32",
       "isLead": false,
-      "category": "Motorsport",
-      "timeAgo": "2026-12-22T20:00:05+00:00",
-      "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
-      "summary": "Almost instantly after Fred Vasseur resigned as Ferrari team principal on 14 December, Christian Horner topped fan polls as Maranello’s marquee free agent. Former Haas boss Guenther Steiner, however, doubts Ferrari’s top brass actually wants him. Speaking on The Red Flags…",
+      "category": "Tech",
+      "timeAgo": "2026-12-23T19:00:10+00:00",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "summary": "BepiColombo&#x27;s failure to ditch its sunshield could have limited impacts on scientific return.",
       "bullets": [],
-      "url": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www"
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
     }
   ]
 }
